@@ -89,7 +89,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 mark{background:color-mix(in srgb,var(--ok) 28%,transparent);color:inherit;padding:0 5px;border-radius:6px;font-weight:700}mark.n{background:color-mix(in srgb,var(--blue) 25%,transparent)}
 .ptS{font-size:1.7rem;line-height:1.7;margin:6px 0}.ptE{font-size:1.2rem;line-height:1.6;margin:6px 0}
 .pin{width:6em;padding:8px;font:inherit;font-size:1.5rem;text-align:center;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin:6px}.pin:focus{outline:none;border-color:var(--red)}.pin.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 20%,var(--bg))}.pin.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 20%,var(--bg))}
-.pto .o{font-size:1.5rem}.o.sel{border-color:var(--blue);background:color-mix(in srgb,var(--blue) 18%,var(--bg))}
+.pto .o{font-size:1.5rem}.o.sel{border-color:var(--blue);background:color-mix(in srgb,var(--blue) 18%,var(--bg))}.o.sel.ok{background:var(--ok);color:#fff;border-color:var(--ok)}.o.sel.bad{background:var(--bad);color:#fff;border-color:var(--bad)}.o.sel.ok small,.o.sel.bad small{color:#ffffffcc}
 .ptx{text-align:left;background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:10px;padding:10px 12px;margin-top:10px;font-size:.9rem;font-weight:400}.ptx small{color:var(--mut)}
 .gl{text-align:left;max-height:62vh;overflow:auto;margin:10px 0}.gp{margin:10px 0 16px}.gh{font-size:1.7rem;color:var(--red);border-bottom:2px solid var(--line);margin-bottom:6px}.gu{padding:8px 4px;border-bottom:1px solid var(--line);font-size:.92rem}.gu .ptE,.gu .jp{margin:3px 0;font-size:1rem}
 [hidden]{display:none!important}
@@ -1257,6 +1257,53 @@ mark{background:color-mix(in srgb,var(--ok) 28%,transparent);color:inherit;paddi
 3|-|mientras|-|-|Estudio [] escucho música.|mientras|-|cuando pero porque
 3|-|aunque|-|-|[] llueva, iré.|aunque|-|porque si pero
 3|-|sino|-|-|No quiero té, [] café.|sino|-|pero porque que
+2|x_nitsuite|x_acerca|環境:かんきょう [] の レポート を 書きました:かきました|について|Escribí un informe [] el medio ambiente.|sobre;acerca de|によって として にとって|con por en
+2|x_nitsuite|x_acerca|日本:にほん の 歴史:れきし [] 勉強:べんきょう して います|について|Estudio [] la historia de Japón.|sobre;acerca de|によって として にとって|con por en
+3|x_nitsuite|x_acerca|その 件:けん [] 友達:ともだち と 話しました:はなしました|について|Hablé con mi amigo [] ese asunto.|sobre;acerca de;de|によって として にとって|a por en
+3|x_nokanshite|x_respecto|この 問題:もんだい [] 質問:しつもん が あります|に関して;について|Tengo una pregunta [] este problema.|respecto a;en relación con;sobre;acerca de|として によって にとって|con por en
+3|x_niyotte|x_segun|人:ひと [] 考え:かんがえ が 違います:ちがいます|によって|[] la persona, las ideas son distintas.|según;dependiendo de|について として にとって|con por en
+3|x_niyotte|por_agente|この 絵:え は ピカソ [] 描かれました:かかれました|によって|Este cuadro fue pintado [] Picasso.|por|について として にとって|con en de
+3|x_niyotte|por_causa|台風:たいふう [] 電車:でんしゃ が 止まりました:とまりました|によって;で|Los trenes se detuvieron [] el tifón.|por;debido a;a causa de|について として にとって|con en de
+2|x_niyoruto|x_segun_fuente|天気予報:てんきよほう [] 明日:あした は 雨:あめ です|によると;によれば|[] el pronóstico, mañana lloverá.|según;de acuerdo con|について として にとって|con por en
+2|x_niyoruto|x_segun_fuente|ニュース [] 事故:じこ が ありました|によると;によれば|[] las noticias, hubo un accidente.|según;de acuerdo con|について として にとって|con por en
+3|x_toshite|x_como|私:わたし は 留学生:りゅうがくせい [] 日本:にほん に 来ました:きました|として|Vine a Japón [] estudiante de intercambio.|como;en calidad de|について によって にとって|con por en
+3|x_toshite|x_como|彼:かれ は 医者:いしゃ [] 働いて:はたらいて います|として|Él trabaja [] médico.|como;de|について によって にとって|con por en
+3|x_nitotte|x_para_pov|私:わたし [] 家族:かぞく は 一番:いちばん 大切:たいせつ です|にとって|[] mí, la familia es lo más importante.|para|について として によって|con por en
+3|x_nitotte|x_para_pov|日本語:にほんご は 外国人:がいこくじん [] 難しい:むずかしい です|にとって|El japonés es difícil [] los extranjeros.|para|について として によって|con por en
+3|x_nitaishite|x_hacia|お客様:おきゃくさま [] 失礼:しつれい な こと を しました|に対して|Fui descortés [] el cliente.|con;hacia|について として にとって|por en de
+3|x_nitaishite|x_frente|兄:あに は 社交的:しゃこうてき な の [] 弟:おとうと は 内気:うちき です|に対して|Mi hermano mayor es sociable, [] el pequeño es tímido.|mientras que;en cambio|について として にとって|porque que si
+3|x_nokurabete|x_compar|去年:きょねん [] 今年:ことし は 暑い:あつい です|に比べて|[] el año pasado, este año hace más calor.|en comparación con;comparado con|について として によって|con por en
+2|x_notameni|x_para_ben|家族:かぞく [] 働いて:はたらいて います|のために|Trabajo [] mi familia.|para;por|について として にとって|con en de
+2|x_tame|para_fin|試験:しけん に 合格:ごうかく する [] 毎日:まいにち 勉強:べんきょう します|ために|[] aprobar el examen, estudio todos los días.|para|ので のに けど|por con de
+3|x_youni|para_fin|忘れない:わすれない [] メモ を 取りました:とりました|ように|Tomé nota [] no olvidarlo.|para|ので のに けど|con por de
+2|x_node|x_como_causa|雨:あめ だった [] 家:いえ に いました|ので;から|[] llovía, me quedé en casa.|como;porque|のに けど し|pero aunque si
+3|x_noni|x_pesar|一生懸命:いっしょうけんめい 勉強:べんきょう した [] 落ちました:おちました|のに|[] haber estudiado mucho, suspendí.|a pesar de;pese a|ので から し|por con de
+2|x_kedo|pero|この 店:みせ は 安い:やすい [] おいしくない です|けど;が|Esta tienda es barata, [] no está rica.|pero|ので から し|porque y que
+3|x_ga_contrast|pero|私:わたし は 行きます:いきます [] 彼:かれ は 行きません:いきません|が;けど|Yo voy, [] él no va.|pero|ので から し|porque y que
+2|x_shi|x_ademas|この 店:みせ は 安い:やすい [] おいしい です|し|Esta tienda es barata [] además está rica.|y|ので から けど|o pero que
+3|x_temo|aunque|雨:あめ が 降って:ふって [] 行きます:いきます|も|[] llueva, iré.|aunque;incluso si|は を に|porque pero cuando
+2|x_tara|si|お金:おかね が あっ [] 車:くるま を 買います:かいます|たら|[] tuviera dinero, compraría un coche.|si|ので から けど|aunque porque cuando
+3|x_ba|si|安けれ:やすけれ [] 買います:かいます|ば|[] es barato, lo compro.|si|ので から けど|porque cuando como
+2|x_nagara|mientras|音楽:おんがく を 聞き:きき [] 勉強:べんきょう します|ながら|Estudio [] escucho música.|mientras|ので から けど|cuando pero porque
+2|x_mae|x_antes|食べる:たべる [] 手:て を 洗います:あらいます|前に|Me lavo las manos [] comer.|antes de|後で ので から|después desde hasta
+2|x_ato|x_despues|ご飯:ごはん を 食べた:たべた [] 歯:は を 磨きます:みがきます|後で|Me cepillo los dientes [] comer.|después de|前に ので から|antes desde hasta
+3|x_toki|cuando|日本:にほん に 行く:いく [] パスポート を 持って:もって いきます|とき|[] voy a Japón, llevo el pasaporte.|cuando|ので から けど|porque pero aunque
+3|x_dewanaku|sino|お茶:おちゃ [] コーヒー を 飲みました:のみました|ではなく|No tomé té, [] café.|sino|について として にとって|pero porque que
+3|x_nitsurete|x_amedida|年:とし を 取る:とる [] 体力:たいりょく が 落ちます:おちます|につれて|[] se envejece, disminuye la fuerza física.|a medida que;conforme|について として によって|si porque cuando
+3|x_dakedenaku|x_no_solo|漢字:かんじ [] 発音:はつおん も 難しい:むずかしい です|だけでなく|[] los kanji, también la pronunciación es difícil.|no solo|だけ しか ばかり|solo sino pero
+3|x_kadouka|x_si_ind|彼:かれ が 来る:くる [] 分かりません:わかりません|かどうか|No sé [] vendrá.|si|ので のに けど|que como cuando
+3|x_toiu|x_llamado|田中:たなか [] 人:ひと が 来ました:きました|という|Vino un hombre [] Tanaka.|llamado;de nombre|について として にとって|con de por
+3|x_kawari|x_en_vez|私:わたし [] 彼:かれ が 行きます:いきます|の代わりに|[] mí, él va.|en lugar de;en vez de|のために として にとって|con por sin
+3|-|x_pesar|-|-|[] la lluvia, salimos a caminar.|a pesar de;pese a|-|por con de
+3|-|x_debido|-|-|[] la huelga, el tren no llegó.|debido a;a causa de;por culpa de;por|-|con en de
+3|-|x_gracias|-|-|[] tu ayuda, aprobé el examen.|gracias a|-|por con de
+2|-|x_segun_fuente|-|-|[] el mapa, el hotel está cerca.|según;de acuerdo con|-|con por en
+2|-|x_acerca|-|-|Quiero saber más [] Japón.|sobre;acerca de;de|-|con por en
+3|-|x_ademas_de|-|-|[] inglés, hablo japonés.|además de;aparte de|-|con por en
+3|-|x_para_que|-|-|Habla despacio [] te entienda.|para que|-|porque aunque cuando
+3|-|x_en_vez|-|-|Tomo té [] café.|en vez de;en lugar de|-|sino pero y
+3|-|x_amedida|-|-|[] pasa el tiempo, me siento mejor.|a medida que;conforme|-|si aunque porque
+2|-|x_llamado|-|-|Tengo un amigo [] Pablo.|llamado;que se llama;de nombre|-|de con que
 </script>
 <script type="text/plain" id="sents">
 # nivel|gramática|español|japonés (/ separa bloques de orden libre; kanji:lectura)|trampas|registro c/n/cn|español en bloques libres|español alternativo ; …|japonés alternativo ; …
@@ -1663,7 +1710,7 @@ function ro(s){s=s.replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-9
 const say=t=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="ja-JP";u.rate=.85;speechSynthesis.speak(u)}catch(e){}};
 const SPEECH="speechSynthesis" in window;
 /* ── Ajustes de partida ── */
-const C={mode:"mix",rule:"clasico",esc:"todo",timer:false,hint:true,ro:true,voice:false,cats:Object.keys(CT),pairs:8,ptype:"ie",dir:"mix",lvl:0,frule:"clasico",traps:true,ftimer:false,sc:false,dal:"ja",dtask:"copy",dcont:"w",drule:"clasico",dslow:false,dicon:false,tsc:["h"],tset:["b"],tsp:["l"],ttask:"same",tguide:"on",tstrat:"all",trule:"clasico",ttimer:false,tsay:false,pl:"jp",pdir:"es2jp",pfmt:"write",pgj:["b","c","q","f"],pge:["p","cj"],prule:"clasico",ptimer:false,pexp:true,phint:false,psay:false,pgv:"jp"};
+const C={mode:"mix",rule:"clasico",esc:"todo",timer:false,hint:true,ro:true,voice:false,cats:Object.keys(CT),pairs:8,ptype:"ie",dir:"mix",lvl:0,frule:"clasico",traps:true,ftimer:false,sc:false,dal:"ja",dtask:"copy",dcont:"w",drule:"clasico",dslow:false,dicon:false,tsc:["h"],tset:["b"],tsp:["l"],ttask:"same",tguide:"on",tstrat:"all",trule:"clasico",ttimer:false,tsay:false,pl:"jp",pdir:"es2jp",pfmt:"write",pgj:["b","c","q","f","x"],pge:["p","cj","cx"],prule:"clasico",ptimer:false,pexp:true,phint:false,psay:false,pgv:"jp"};
 const isK=c=>/^[ァ-ヶー]+$/.test(c.h);
 const escOk=c=>C.esc=="hira"?!isK(c):C.esc=="kata"?isK(c):C.esc=="kanji"?!!c.k:true;
 const D=c=>C.esc=="kanji"?c.k:C.esc=="todo"?(c.k||c.h):c.h;
@@ -1678,7 +1725,7 @@ const GAMES=[
 {id:"frase",ico:"🧱",name:"Oraciones",desc:"Construye frases con bloques de ひらがな, カタカナ y 漢字, en ambas direcciones. Con bloques trampa.",tag:"Bloques · gramática",run:()=>setup("frase")},
 {id:"dict",ico:"🎧",name:"Dictado",desc:"Escucha en japonés, en español o en ambos y escribe lo que oyes o su traducción. Acepta kana, kanji y romaji.",tag:"Audio · escritura",run:()=>setup("dict")},
 {id:"traz",ico:"✍️",name:"Trazos",desc:"Dibuja el carácter trazo a trazo y en el orden correcto, con revisión automática en colores. Hiragana, katakana y vocales.",tag:"Dibujo · orden de trazos",run:()=>setup("traz")},
-{id:"part",ico:"🔗",name:"Partículas",desc:"Completa la partícula (は, に, で…) o el conector español (a, en, por…) y aprende cuándo usarla. Escribir, elegir, clasificar, detective y traducción.",tag:"Gramática · usos",run:()=>setup("part")}];
+{id:"part",ico:"🔗",name:"Partículas",desc:"Completa la partícula (は, に, で…, について, によって…) o el conector español (a, en, por, según…) y aprende cuándo usarla. Escribir, elegir, clasificar, detective y traducción.",tag:"Gramática · usos",run:()=>setup("part")}];
 const MODES=[["mix","🎲"],["ico2es","🖼️ → 🇪🇸"],["ico2jp","🖼️ → 🇯🇵"],["es2ico","🇪🇸 → 🖼️"],["jp2ico","🇯🇵 → 🖼️"],["jp2es","🇯🇵 → 🇪🇸"],["ear2ico","🔊 → 🖼️"]];
 const MIX=["ico2es","ico2jp","es2ico","jp2ico","jp2es"];
 const RULES=[["clasico","🎯 Clásico","15 rondas: suma el mayor puntaje posible."],["super","❤️ Supervivencia","Tienes 3 vidas. Aguanta tantas tarjetas como puedas."],["sprint","⚡ Sprint","60 segundos en total. Cada fallo resta 3 s."]];
@@ -1976,18 +2023,74 @@ desde:["desde","Punto de partida","Origen en el espacio o en el tiempo.","から
 y:["y","Suma","Une elementos.","と / や"],o:["o","Alternativa","Elige entre opciones.","か"],pero:["pero","Contraste","Oposición entre dos ideas.","が / けど"],porque:["porque","Causa","Introduce la razón.","から / ので"],
 que_comp:["que","Comparación","En «más… que».","より"],que_conj:["que","Conjunción de cita","Introduce lo dicho o pensado.","と"],si:["si","Condición","Plantea una hipótesis.","たら / ば / と"],como:["como","Modo o semejanza","Manera de hacer algo.","ように / みたいに"],cuando:["cuando","Tiempo","Momento en que ocurre algo.","とき / と"],mientras:["mientras","Simultaneidad","Dos acciones a la vez.","ながら"],aunque:["aunque","Concesión","A pesar de algo.","けど / のに / ても"],sino:["sino","Corrección","Sustituye lo negado por otra cosa.","ではなく"],
 tambien:["también","Adición","Añade algo más.","も"],solo:["solo","Limitación","Limita a un único elemento: solo, solamente.","だけ / ばかり"],mas_que:["más que","Solo (con negación)","No… más que: solo.","しか…ない"],tanto:["tanto","Igualdad de grado","No… tanto… como.","ほど"],unos:["unos / unas","Aproximación","Cantidad aproximada.","ぐらい"],incluso:["incluso","Énfasis","Hasta lo más extremo.","でも"],antes_de:["antes de","Plazo","Antes de una hora o fecha.","までに"]};
+Object.assign(JU,{
+x_nitsuite:["について","Tema","Indica el asunto sobre el que se habla, piensa o escribe. Para modificar un sustantivo, añade の.","sobre / acerca de"],
+x_nokanshite:["に関して","Relativo a","Más formal que について: «en relación con» un asunto.","respecto a / en relación con"],
+x_niyotte:["によって","Medio, causa, autor o variación","Según el contexto: quién hace algo (pasiva), por qué ocurre, o «depende de» (人によって = según la persona).","por / según / a causa de"],
+x_niyoruto:["によると","Fuente de información","Cita la fuente de un dato o rumor; suele terminar en そうだ, らしい o ようだ.","según"],
+x_toshite:["として","Papel o calidad","En calidad de qué actúa o se considera algo o alguien.","como / en calidad de"],
+x_nitotte:["にとって","Punto de vista","Desde la perspectiva de alguien: «para mí, es…».","para (mí)"],
+x_nitaishite:["に対して","Dirigido a / contraste","Actitud hacia alguien o algo, o contraste entre dos cosas.","con / hacia / mientras que"],
+x_nokurabete:["に比べて","Comparación","Poner dos cosas lado a lado: «comparado con…».","en comparación con"],
+x_notameni:["のために","Beneficio o finalidad (sustantivo)","Sustantivo + のために: para el bien de alguien o con un fin.","para / por"],
+x_tame:["ために","Finalidad (verbo)","Verbo en forma diccionario + ために: para conseguir algo.","para"],
+x_youni:["ように","Finalidad de resultado","Para que algo ocurra o no (verbo potencial o negativo + ように).","para / para que"],
+x_node:["ので","Causa objetiva","Razón expuesta con naturalidad; más suave y cortés que から.","como / porque"],
+x_noni:["のに","Contradicción","El resultado es contrario a lo esperado; añade queja o sorpresa.","a pesar de que"],
+x_kedo:["けど","Contraste suave","Oposición coloquial entre dos cláusulas (が es más formal).","pero / aunque"],
+x_ga_contrast:["が","Contraste entre cláusulas","Al final de una cláusula une dos ideas opuestas: «…, pero…».","pero"],
+x_shi:["し","Enumeración de razones","Suma motivos o rasgos: «es barato y además está rico».","y además"],
+x_temo:["も","Concesión (〜ても)","Verbo en forma て + も: aunque ocurra A, B sigue igual.","aunque / incluso si"],
+x_tara:["たら","Condición","Si o cuando ocurre A (verbo en pasado + ら).","si / cuando"],
+x_ba:["ば","Condición hipotética","Si A, entonces B; A es la condición necesaria.","si"],
+x_nagara:["ながら","Simultaneidad","Dos acciones a la vez del mismo sujeto (raíz del verbo + ながら).","mientras"],
+x_mae:["前に","Anterioridad","Acción anterior a otra: verbo en forma diccionario + 前に.","antes de"],
+x_ato:["後で","Posterioridad","Acción posterior a otra: verbo en pasado + 後で.","después de"],
+x_toki:["とき","Momento","Cuando ocurre algo; el verbo va en forma llana delante.","cuando"],
+x_dewanaku:["ではなく","Sustitución","Niega A y presenta B: «no A, sino B».","no… sino"],
+x_nitsurete:["につれて","Cambio proporcional","A medida que A cambia, B cambia también.","a medida que / conforme"],
+x_dakedenaku:["だけでなく","No solo","Añade algo más: no solo A, también B.","no solo… sino también"],
+x_kadouka:["かどうか","Pregunta indirecta","Convierte una duda de sí o no en parte de la frase.","si"],
+x_toiu:["という","Denominación","Presenta el nombre o el contenido de algo: «un señor llamado…».","llamado / que dice"],
+x_kawari:["の代わりに","Sustitución","Una cosa o persona ocupa el lugar de otra.","en lugar de / en vez de"]});
+Object.assign(EU,{
+x_acerca:["sobre / acerca de","Tema","Introduce el asunto del que se trata.","について"],
+x_respecto:["respecto a","Relativo a","En relación con un asunto (más formal).","に関して"],
+x_segun:["según","Variación","Según quién o qué, el resultado cambia.","によって"],
+x_segun_fuente:["según","Fuente de información","Cita la fuente de un dato.","によると"],
+x_como:["como / en calidad de","Papel o calidad","Desde qué papel actúa alguien.","として"],
+x_para_pov:["para","Punto de vista","Desde la perspectiva de alguien: «para mí».","にとって"],
+x_hacia:["con / hacia","Actitud dirigida a","Cómo se trata a alguien o qué actitud se tiene hacia algo.","に対して"],
+x_frente:["mientras que","Contraste","Contrapone dos cosas o personas.","に対して"],
+x_compar:["en comparación con","Comparación","Pone dos cosas lado a lado.","に比べて"],
+x_para_ben:["para / por","Beneficio","Para el bien de alguien.","のために"],
+x_amedida:["a medida que","Cambio proporcional","Dos cosas cambian a la vez.","につれて"],
+x_pesar:["a pesar de","Concesión","Algo ocurre aunque no se esperaba.","のに / けど"],
+x_como_causa:["como","Causa al inicio","Da la razón antes de lo que sigue: «como llovía…».","ので"],
+x_ademas:["y además","Suma de razones","Añade otra razón o rasgo.","し"],
+x_antes:["antes de","Anterioridad","Una acción ocurre antes de otra.","前に"],
+x_despues:["después de","Posterioridad","Una acción ocurre tras otra.","後で"],
+x_llamado:["llamado","Denominación","Presenta cómo se llama algo o alguien.","という"],
+x_debido:["debido a","Causa formal","Causa explicada con registro formal.","によって / により"],
+x_gracias:["gracias a","Causa positiva","La causa es algo favorable.","おかげで"],
+x_ademas_de:["además de","Suma","Añade un elemento más: además de A, B.","に加えて"],
+x_para_que:["para que","Finalidad con otro sujeto","Con subjuntivo: para que alguien haga algo.","ように"],
+x_en_vez:["en vez de","Sustitución","Elige una cosa en lugar de otra.","の代わりに / ではなく"],
+x_no_solo:["no solo","Suma enfática","No solo A, sino también B.","だけでなく"],
+x_si_ind:["si","Pregunta indirecta","Introduce una duda de sí o no.","かどうか"]});
+const ARD={"前に":"まえに","後で":"あとで","に対して":"にたいして","に比べて":"にくらべて","に関して":"にかんして","の代わりに":"のかわりに"};
 const JGR={};"はがをにでへともの".split("").forEach(c=>JGR[c]="b");["から","まで","より","や","か"].forEach(c=>JGR[c]="c");["だけ","しか","ばかり","ほど","ぐらい","くらい","でも","ずつ","までに"].forEach(c=>JGR[c]="q");["ね","よ"].forEach(c=>JGR[c]="f");
 const ECJ=new Set(["y","o","pero","porque","que","si","como","cuando","mientras","aunque","sino"]);
 const JC=[["は","が","も"],["に","で","へ","と"],["を","の","が","に"],["から","まで","より","に"],["や","と","か","も"],["だけ","しか","ばかり","ほど","ぐらい"],["ね","よ","か","な"]],ECG=[["a","en","de","con"],["por","para","sin","sobre"],["desde","hasta","hacia","entre"],["y","o","pero","porque"],["que","si","como","cuando"],["mientras","aunque","pero","sino"]];
 const PI=$("parts").textContent.split("\n").filter(l=>l.trim()&&l[0]!="#").map(l=>{const f=l.trim().split("|"),d=x=>!x||x=="-"?null:x;return{lv:+f[0],ju:d(f[1]),eu:d(f[2]),jp:d(f[3])?P(f[3]):null,ja:d(f[4])?f[4].split(";"):[],es:d(f[5]),ea:d(f[6])?f[6].split(";"):[],jd:d(f[7])?f[7].split(" "):null,ed:d(f[8])?f[8].split(" "):null}});
-const pjg=it=>JGR[it.ja[0]]||"b",peg=it=>ECJ.has(it.ea[0].toLowerCase().split(" ")[0])?"cj":"p";
+const pjg=it=>it.ju&&it.ju.startsWith("x_")?"x":JGR[it.ja[0]]||"b",peg=it=>it.eu&&it.eu.startsWith("x_")?"cx":ECJ.has(it.ea[0].toLowerCase().split(" ")[0])?"cj":"p";
 const mtc=(k,v,l)=>`<button class="f ${C[k].includes(v)?"on":""}" data-a="mt" data-k="${k}" data-v="${v}">${l}</button>`;
 function ptPool(){return PI.filter(it=>{if(C.lvl&&it.lv!=C.lvl)return false;if(C.pl=="jp")return it.jp&&C.pgj.includes(pjg(it));if(C.pl=="es")return it.es&&C.pge.includes(peg(it));return it.jp&&it.es&&C.pgj.includes(pjg(it))})}
 function pOpts(ans,l,given){const acc=new Set(ans.map(a=>a.toLowerCase()));let d=(given||[]).filter(x=>!acc.has(x.toLowerCase()));if(d.length<3){const Gs=l=="jp"?JC:ECG,pool=[...Gs.filter(g=>g.includes(ans[0])).flat(),...Gs.flat()];for(const x of shuf(pool)){if(d.length>=3)break;if(!acc.has(x.toLowerCase())&&!d.includes(x))d.push(x)}}return shuf([ans[0],...d.slice(0,3)])}
 function pCls(key,l){const cat=l=="jp"?JU:EU,p=cat[key][0],ks=Object.keys(cat).filter(k=>k!=key),same=shuf(ks.filter(k=>cat[k][0]==p)),oth=shuf(ks.filter(k=>cat[k][0]!=p));return shuf([key,...[...same,...oth].slice(0,3)]).map(k=>({k,label:`${cat[k][0]} · ${cat[k][1]}`}))}
 const capf=s=>s[0].toUpperCase()+s.slice(1);
 const jpSent=(it,st,x)=>it.jp.map(b=>b.t=="[]"?(st=="blank"?'<span class="bl">&nbsp;</span>':st=="fill"?`<mark>${it.ja[0]}</mark>`:st=="show"?`<mark class="n">${x}</mark>`:it.ja[0]):b.t).join("");
-const jpRom=(it,st,x)=>it.jp.map(b=>b.t=="[]"?(st=="blank"?"( )":rb({t:st=="show"?x:it.ja[0],r:""})):rb(b)).join(" ");
+const jpRom=(it,st,x)=>it.jp.map(b=>b.t=="[]"?(st=="blank"?"( )":rb({t:st=="show"?x:it.ja[0],r:ARD[st=="show"?x:it.ja[0]]||""})):rb(b)).join(" ");
 const esSent=(it,st,x)=>{const w=st=="show"?x:it.ea[0],f=it.es.startsWith("[]")?capf(w):w;return it.es.replace("[]",st=="blank"?'<span class="bl">&nbsp;</span>':st=="fill"?`<mark>${f}</mark>`:st=="show"?`<mark class="n">${f}</mark>`:f)};
 function ptMk(){if(!G.q.length)G.q=shuf(G.p.slice());let it=G.q.pop();if(it===G.last&&G.q.length){const y=G.q.pop();G.q.push(it);it=y}G.last=it;
 const pl=C.pl,fmt=C.pfmt=="mix"?rnd(["write","choose","class","detect"]):C.pfmt,dir=pl=="tr"?(C.pdir=="mix"?rnd(["es2jp","jp2es","both"]):C.pdir):null,main=pl=="es"?"es":"jp",q={it,fmt,pl,dir,main,bl:[],sel:[null,null]};
@@ -2002,7 +2105,7 @@ else if(q.pl=="es"){h+=`<div class="lb">COMPLETA · 🇪🇸</div>`+esB("blank")
 else if(q.dir=="es2jp")h+=`<div class="lb">MIRA · 🇪🇸</div>`+esB("fill")+`<div class="lb">COMPLETA · 🇯🇵</div>`+jpB("blank");
 else if(q.dir=="jp2es")h+=`<div class="lb">MIRA · 🇯🇵</div>`+jpB("fill")+`<div class="lb">COMPLETA · 🇪🇸</div>`+esB("blank");
 else h+=`<div class="lb">COMPLETA · 🇯🇵 + 🇪🇸</div>`+jpB("blank")+esB("blank");
-const two=q.bl.length>1;a=q.bl.map((b,i)=>q.fmt=="write"?`<div class="row">${two?fl(b.l):""}<input id="pi${i}" class="pin" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${b.l=="jp"?"は / ha":"palabra"}"></div>`:`${two?`<div class="cnt">${fl(b.l)}</div>`:""}<div class="og ic pto">${b.opts.map(o=>`<button class="o ${b.l=="jp"?"jp":""}" data-a="pch" data-b="${i}" data-v="${o}">${o}${b.l=="jp"&&C.ro?`<small>${rb({t:o,r:""})}</small>`:""}</button>`).join("")}</div>`).join("")}
+const two=q.bl.length>1;a=q.bl.map((b,i)=>q.fmt=="write"?`<div class="row">${two?fl(b.l):""}<input id="pi${i}" class="pin" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${b.l=="jp"?"は / ha":"palabra"}"></div>`:`${two?`<div class="cnt">${fl(b.l)}</div>`:""}<div class="og ic pto">${b.opts.map(o=>`<button class="o ${b.l=="jp"?"jp":""}" data-a="pch" data-b="${i}" data-v="${o}">${o}${b.l=="jp"&&C.ro?`<small>${rb({t:o,r:ARD[o]||""})}</small>`:""}</button>`).join("")}</div>`).join("")}
 else if(q.fmt=="class"){const par=q.main=="jp"?it.ja[0]:it.ea[0];h+=`<div class="lb">¿QUÉ FUNCIÓN CUMPLE «${par}»?</div>`+(q.main=="jp"?jpB("fill"):esB("fill"));if(q.pl=="tr"&&it.es)h+=esB("fill");else if(C.phint&&q.pl=="jp"&&it.es)h+=`<div class="cnt">🇪🇸 ${esSent(it,"plain")}</div>`;a=`<div class="og">${q.opts.map(o=>`<button class="o" data-a="pcl" data-v="${o.k}">${o.label}</button>`).join("")}</div>`}
 else{h+=`<div class="lb">¿ESTÁ BIEN ASÍ?</div>`+(q.main=="jp"?jpB("show",q.shown):esB("show",q.shown));if(q.pl=="tr"&&it.es)h+=esB("fill");a=`<div class="og ic pto">${q.opts.map(o=>`<button class="o ${o!="✅"&&q.main=="jp"?"jp":""}" data-a="pdt" data-v="${o}">${o=="✅"?"✅ Está bien":o}</button>`).join("")}</div>`}
 return`<div id="pq">${h}</div>${a}`}
@@ -2012,14 +2115,14 @@ const info=C.prule=="clasico"?`${G.n+1} / ${G.total}`:C.prule=="super"?hearts(G.
 $("app").innerHTML=`<div class="panel"><div class="hud"><span>${info}</span><span>🔥 ${G.st}</span><span>⭐ ${G.score}</span></div>${G.tl||C.prule=="sprint"?'<div class="tb"><i id="bar"></i></div>':""}${ptHTML(q)}<div class="msg" id="msg"></div><div class="acts" id="pa">${q.fmt=="write"?'<button class="act" data-a="pchk">Comprobar ✓</button>':""}<button class="f" data-a="phint">💡 Pista</button></div><div class="acts"><button class="act alt" id="pn" data-a="pnx" hidden>Siguiente ➜</button><button class="f" data-a="home">✕ Salir</button></div></div>`;
 const i=$("pi0");if(i&&i.focus)i.focus()}
 function ptTick(){if(!G||!G.cq)return;if(C.prule=="sprint"){G.left-=.1;const s=$("sl");if(s)s.textContent=Math.max(0,Math.ceil(G.left));const b=$("bar");if(b){b.style.width=Math.max(0,G.left/60*100)+"%";b.className=G.left<10?"lo":""}if(G.left<=0)endPt()}else if(G.tl&&!G.busy){const e=Date.now()-G.t0,b=$("bar");if(b){b.style.width=Math.max(0,100-e/G.tl*100)+"%";b.className=e>G.tl*.7?"lo":""}if(e>=G.tl)ptFin(G.cq.bl.length?G.cq.bl.map(()=>false):[false],"time")}}
-function ptVal(l,raw,ans){raw=raw.normalize("NFKC").trim();if(!raw)return false;if(l=="es")return ans.some(a=>ns0(a)==ns0(raw));if(/[\u3040-\u30ff]/.test(raw))return ans.some(a=>nk(a)==nk(raw));const r=nr(raw);return ans.some(a=>nr(ro(a))==r||(PR[a]&&nr(PR[a])==r))}
+function ptVal(l,raw,ans){raw=raw.normalize("NFKC").trim();if(!raw)return false;if(l=="es")return ans.some(a=>ns0(a)==ns0(raw));if(/[\u3040-\u30ff\u4e00-\u9fff]/.test(raw))return ans.some(a=>nk(a)==nk(raw)||nk(ARD[a]||a)==nk(raw));const r=nr(raw);return ans.some(a=>nr(ro(ARD[a]||a))==r||(PR[a]&&nr(PR[a])==r))}
 function ptChk(){const q=G&&G.cq;if(!q||G.busy||q.fmt!="write")return;const v=q.bl.map((b,i)=>($("pi"+i)||{value:""}).value);if(v.some(x=>!x.trim()))return;const res=q.bl.map((b,i)=>ptVal(b.l,v[i],b.ans));if(res.every(Boolean)||G.att>=1||C.prule=="sprint"){q.bl.forEach((b,i)=>{const e=$("pi"+i);if(e){e.className="pin "+(res[i]?"ok":"bad");e.disabled=true}});return ptFin(res)}G.att++;$("msg").innerHTML="🤔 Casi… revisa y vuelve a intentarlo. <small>(un intento más)</small>"}
 function ptMark(sel,ok,bad){document.querySelectorAll(sel).forEach(b=>{if(ok(b.dataset.v))b.classList.add("ok");else if(bad(b.dataset.v))b.classList.add("bad")})}
 function ptPick(i,v){const q=G&&G.cq;if(!q||G.busy)return;q.sel[i]=v;document.querySelectorAll(`.o[data-b="${i}"]`).forEach(b=>b.classList.toggle("sel",b.dataset.v==v));if(q.bl.every((b,j)=>q.sel[j]!=null)){const res=q.bl.map((b,j)=>b.ans.some(a=>a.toLowerCase()==q.sel[j].toLowerCase()));q.bl.forEach((b,j)=>ptMark(`.o[data-b="${j}"]`,x=>b.ans.some(a=>a.toLowerCase()==x.toLowerCase()),x=>x==q.sel[j]));ptFin(res)}}
 function ptCls(v){const q=G&&G.cq;if(!q||G.busy)return;ptMark(".o",x=>x==q.key,x=>x==v);ptFin([v==q.key])}
 function ptDet(v){const q=G&&G.cq;if(!q||G.busy)return;ptMark(".o",x=>x==q.corr,x=>x==v);ptFin([v==q.corr])}
 function ptHint(){const q=G&&G.cq;if(!q||G.busy)return;G.hint++;const it=q.it,u=q.main=="es"?EU[it.eu]:JU[it.ju];$("msg").innerHTML=q.fmt=="class"?`💡 Equivale a: <b>${u[3]}</b>`:`💡 Función: <b>${u[1]}</b>`}
-const ptx=u=>u?`<div class="ptx">🏷️ <b class="${/[\u3040-\u30ff]/.test(u[0])?"jp":""}">${u[0]}</b> · <b>${u[1]}</b><br>${u[2]}<br><small>≈ ${u[3]}</small></div>`:"";
+const ptx=u=>u?`<div class="ptx">🏷️ <b class="${/[\u3040-\u30ff\u4e00-\u9fff]/.test(u[0])?"jp":""}">${u[0]}</b> · <b>${u[1]}</b><br>${u[2]}<br><small>≈ ${u[3]}</small></div>`:"";
 function ptFin(res,why){if(!G||G.busy)return;G.busy=true;const q=G.cq,it=q.it,all=res.every(Boolean),k=res.filter(Boolean).length/res.length,pr=C.prule=="practica";G.n++;let pts=0;
 if(all){G.ok++;G.st++;G.ms=Math.max(G.ms,G.st);pts=pr?0:Math.max(4,10+Math.min(G.st,5)*2-3*G.hint+(G.tl?Math.round(5*(1-(Date.now()-G.t0)/G.tl)):0));G.score+=pts}
 else{G.st=0;if(!pr)G.miss.push(it);if(C.prule=="super")G.lives--;if(C.prule=="sprint")G.left-=3;if(k>0&&!pr){pts=Math.round(k*5);G.score+=pts}}
@@ -2040,7 +2143,7 @@ $("app").innerHTML=`<div class="panel"><h2>📖 Guía</h2><div class="row"><butt
 function setupPt(){const jp=C.pl!="es",n=ptPool().length,tr=C.pl=="tr",
 fn={write:"Escribes la partícula (o el conector).",choose:"Eliges entre 4 opciones coherentes.",class:"Eliges qué función cumple la partícula resaltada.",detect:"Una palabra puede estar mal puesta: ¿está bien o cuál va?",mix:"Alterna los cuatro formatos."}[C.pfmt],
 dn={es2jp:"Ves la frase en español con el conector resaltado y completas la partícula japonesa.",jp2es:"Ves la frase en japonés con la partícula resaltada y completas el conector español.",both:"Completas las dos a la vez, partícula y conector.",mix:"Alterna las tres formas."}[C.pdir];
-$("app").innerHTML=`<div class="panel"><div class="em" style="--cc:#2a5d8f">🔗</div><h2>Partículas</h2><p class="cnt">Completa la palabra que une la frase y aprende cuándo usarla.</p><p class="lb">IDIOMA</p><div class="row">${[["jp","🇯🇵"],["es","🇪🇸"],["tr","🔀 Traducción"]].map(v=>chip("pl",v[0],v[1],C.pl==v[0])).join("")}</div>${tr?`<p class="lb">DIRECCIÓN</p><div class="row">${[["es2jp","🇪🇸 → 🇯🇵"],["jp2es","🇯🇵 → 🇪🇸"],["both","🇯🇵 + 🇪🇸"],["mix","🎲"]].map(v=>chip("pdir",v[0],v[1],C.pdir==v[0])).join("")}</div><div class="note">${dn}</div>`:""}<p class="lb">FORMATO</p><div class="row">${[["write","✍️ Escribir"],["choose","🔘 Elegir"],["class","🏷️ Función"],["detect","🔍 Detective"],["mix","🎲"]].map(v=>chip("pfmt",v[0],v[1],C.pfmt==v[0])).join("")}</div><div class="note">${fn}</div><p class="lb">GRUPO</p><div class="row">${jp?`${mtc("pgj","b","は が を に で へ と も の")}${mtc("pgj","c","から まで より や か")}${mtc("pgj","q","だけ しか ばかり…")}${mtc("pgj","f","ね よ")}`:`${mtc("pge","p","a en de con por para…")}${mtc("pge","cj","y o pero que si…")}`}</div><p class="lb">NIVEL</p><div class="row">${[[0,"Todos"],[1,"🌱 Básico"],[2,"🌿 Intermedio"],[3,"🌳 Avanzado"]].map(v=>chip("lvl",v[0],v[1],C.lvl==v[0])).join("")}</div><p class="lb">REGLAS</p><div class="row">${[["clasico","🎯 10 preguntas"],["super","❤️ Supervivencia"],["sprint","⚡ Sprint 60 s"],["practica","🆓 Práctica"]].map(v=>chip("prule",v[0],v[1],C.prule==v[0])).join("")}</div><p class="lb">EXTRAS</p><div class="row">${tog("ptimer","⏱️ Contrarreloj")}${tog("pexp","📖 Explicaciones")}${tog("phint","🌐 Traducción de apoyo")}${tog("ro","Aa Romaji")}${tog("psay","🔊 Audio")}</div><div class="note">🔗 ${n} ejercicios disponibles${n<4?" · amplía grupos o nivel":""}</div><div class="acts"><button class="act" data-a="start" ${n<4?"disabled":""}>¡A completar! 🔗</button><button class="f" data-a="ptg">📖 Guía</button><button class="f" data-a="home">← Inicio</button></div></div>`}
+$("app").innerHTML=`<div class="panel"><div class="em" style="--cc:#2a5d8f">🔗</div><h2>Partículas</h2><p class="cnt">Completa la palabra que une la frase y aprende cuándo usarla.</p><p class="lb">IDIOMA</p><div class="row">${[["jp","🇯🇵"],["es","🇪🇸"],["tr","🔀 Traducción"]].map(v=>chip("pl",v[0],v[1],C.pl==v[0])).join("")}</div>${tr?`<p class="lb">DIRECCIÓN</p><div class="row">${[["es2jp","🇪🇸 → 🇯🇵"],["jp2es","🇯🇵 → 🇪🇸"],["both","🇯🇵 + 🇪🇸"],["mix","🎲"]].map(v=>chip("pdir",v[0],v[1],C.pdir==v[0])).join("")}</div><div class="note">${dn}</div>`:""}<p class="lb">FORMATO</p><div class="row">${[["write","✍️ Escribir"],["choose","🔘 Elegir"],["class","🏷️ Función"],["detect","🔍 Detective"],["mix","🎲"]].map(v=>chip("pfmt",v[0],v[1],C.pfmt==v[0])).join("")}</div><div class="note">${fn}</div><p class="lb">GRUPO</p><div class="row">${jp?`${mtc("pgj","b","は が を に で へ と も の")}${mtc("pgj","c","から まで より や か")}${mtc("pgj","q","だけ しか ばかり…")}${mtc("pgj","f","ね よ")}${mtc("pgj","x","について によって のに ても…")}`:`${mtc("pge","p","a en de con por para…")}${mtc("pge","cj","y o pero que si…")}${mtc("pge","cx","acerca de · según · a pesar de…")}`}</div><p class="lb">NIVEL</p><div class="row">${[[0,"Todos"],[1,"🌱 Básico"],[2,"🌿 Intermedio"],[3,"🌳 Avanzado"]].map(v=>chip("lvl",v[0],v[1],C.lvl==v[0])).join("")}</div><p class="lb">REGLAS</p><div class="row">${[["clasico","🎯 10 preguntas"],["super","❤️ Supervivencia"],["sprint","⚡ Sprint 60 s"],["practica","🆓 Práctica"]].map(v=>chip("prule",v[0],v[1],C.prule==v[0])).join("")}</div><p class="lb">EXTRAS</p><div class="row">${tog("ptimer","⏱️ Contrarreloj")}${tog("pexp","📖 Explicaciones")}${tog("phint","🌐 Traducción de apoyo")}${tog("ro","Aa Romaji")}${tog("psay","🔊 Audio")}</div><div class="note">🔗 ${n} ejercicios disponibles${n<4?" · amplía grupos o nivel":""}</div><div class="acts"><button class="act" data-a="start" ${n<4?"disabled":""}>¡A completar! 🔗</button><button class="f" data-a="ptg">📖 Guía</button><button class="f" data-a="home">← Inicio</button></div></div>`}
 /* ── Eventos ── */
 document.addEventListener("click",e=>{const t=e.target.closest("[data-a]");if(!t)return;const a=t.dataset.a,v=t.dataset.v,k=t.dataset.k;
 if(a=="game")GAMES.find(g=>g.id==v).run();
