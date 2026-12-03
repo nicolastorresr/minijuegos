@@ -16,6 +16,7 @@ h1{margin:0;font-size:1.9rem;letter-spacing:.15em}header p{margin:4px 0 8px;colo
 h2{margin:6px 0}.sec{text-align:center;letter-spacing:.1em;margin:18px 0 6px}
 .stats,.row,.acts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .pill{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:.85rem;box-shadow:0 2px 6px var(--sh)}
+#st{flex-wrap:nowrap;gap:6px}#st .pill,#cp .pill{padding:3px 9px;font-size:.82rem;white-space:nowrap}#cp{gap:5px}#cp .pill{padding:2px 8px}#st .pill b,#cp .pill b{font-size:.72em;font-weight:600;color:var(--mut)}
 button{font:inherit;color:inherit;cursor:pointer}
 .f{border:1.5px solid var(--red);background:var(--card);color:var(--red);padding:7px 14px;border-radius:999px;transition:.15s}
 .f:hover{transform:translateY(-2px)}.f.on{background:var(--red);color:#fff}
@@ -1113,6 +1114,732 @@ mark{background:color-mix(in srgb,var(--ok) 28%,transparent);color:inherit;paddi
 </script>
 <!-- ═══ BANCO DE FRASES · nivel|gramática|español|japonés|trampas|registro|español en bloques libres|español alternativo|japonés alternativo ═══ -->
 <!-- ═══ EJERCICIOS DE PARTÍCULAS: nivel|uso JP|uso ES|frase JP|resp. JP|frase ES|resp. ES|trampas JP|trampas ES ═══ -->
+<!-- ═══ VARIANTES DE SIGNIFICADO PARA EL DICTADO: principal|variante;variante… (España, Latinoamérica y Chile) ═══ -->
+<script type="text/plain" id="syn">
+# significado principal|variantes separadas por ; (España, Latinoamérica y Chile)
+perro|chucho;can;perrito;perro doméstico
+gato|minino;gatito;michi;felino
+ratón|rata;laucha;ratoncito;roedor
+hámster|hamster
+conejo|conejito;gazapo
+zorro|zorra;zorrito
+oso|osito
+panda|oso panda
+koala|oso koala
+tigre|tigresa
+león|leona
+vaca|res;vaquita;ganado
+cerdo|chancho;puerco;cochino;marrano;guarro;cerdito;lechón;gorrino;porcino
+rana|ranita
+mono|simio;chango;mico;macaco
+gallina|pollo;polla
+pingüino|pinguino
+pájaro|ave;pajarito;pajaro
+pato|ánade;patito
+búho|lechuza;tecolote;mochuelo;buho
+lobo|lobito
+caballo|corcel;jaco;equino;potro
+abeja|abejita
+insecto|bicho;bichito
+mariquita|vaquita de san antonio;catarina;chinita;coccinélido;vaquita;chinita (chile)
+cangrejo|jaiba;cangrejito
+camello|dromedario
+oveja|borrego;ovino
+cabra|chivo;chiva;cabrito
+ciervo|venado;cervatillo;gamo
+murciélago|murcielago;quiróptero
+águila|aguila
+loro|papagayo;cotorra;perico;lorito
+cisne|cisne
+erizo|erizo
+ardilla|ardilla roja
+flamenco|flamingo
+cocodrilo|cocodrilo
+gallo|gallito
+pollito|polluelo;pollo
+pavo|guajolote;chompipe;guanajo
+paloma|palomo
+pavo real|pavo
+jabalí|jabali;cerdo salvaje;puerco salvaje;chancho salvaje
+escorpión|alacrán;escorpion
+escarabajo|coleóptero;cucarrón
+mosquito|zancudo
+lombriz|gusano;lombriz de tierra
+pez globo|pez soplador;pez fugu;fugu;pez erizo
+gamba|camarón;langostino;camaron;gamba
+mofeta|zorrillo;zorrino;skunk
+caniche|poodle;perro caniche
+telaraña|tela de araña;telarana
+microbio|bacteria;germen;microorganismo
+cucaracha|cucaracha
+caballo de carreras|corcel de carreras;caballo de carrera;purasangre
+arroz cocido|arroz;arroz blanco;arroz cocinado;arroz hervido
+bola de arroz|onigiri;bolita de arroz;triángulo de arroz
+ramen|fideos ramen;sopa de fideos
+espaguetis|spaghetti;espagueti;espaguetti;tallarines;fideos;pasta
+tempura|fritura japonesa
+curry|curri;curry japonés
+olla|cazuela;puchero;marmita;cacerola;olla caliente
+empanadilla gyoza|gyoza;gyozas;gyōza;empanadilla;empanadillas;dumpling;empanadilla japonesa;empanadilla china;empanadilla frita
+pan|pan de molde;hallulla;marraqueta
+cruasán|croissant;croasán;cruasan;medialuna;croissant
+sándwich|sandwich;bocadillo;emparedado;sanguche;bocata
+hamburguesa|hamburger;burger
+patatas fritas|papas fritas;fritas;papas a la francesa;french fries;papas
+perrito caliente|hot dog;hotdog;pancho;completo;perro caliente
+beicon|bacon;tocino;tocineta;panceta
+pollo frito|pollo rebozado;pollo karaage;karaage;karaage de pollo;pollo crujiente
+filete|bistec;bife;churrasco;steak
+huevo frito|huevo estrellado;huevo a la plancha;huevo al plato
+tortitas|panqueques;pancakes;hotcakes;crepes;panqueque;pancake;hot cakes
+pastel|torta;tarta;pay;queque;bizcocho
+dónut|donut;dona;rosquilla;rosca;donas
+galleta|galletita;cookie;galleta dulce
+caramelo|dulce;golosina;chuchería;bombón
+helado|nieve;mantecado;gelato
+dango|dango japonés;bolitas de arroz;bolitas dulces
+galleta de arroz|senbei;sembei;tortita de arroz;galleta japonesa
+cerveza|birra;chela;cañita;caña
+sake|saké;vino de arroz
+zumo|jugo;néctar;zumo de fruta;jugo de fruta
+fiambrera bento|bento;bentō;lonchera;tupper;táper;fiambrera;caja de almuerzo;almuerzo en caja;vianda;caja bento
+oden|estofado japonés;guiso japonés
+cacahuete|maní;cacahuate;mani;cacahuete
+palomitas|pochoclo;cabritas;palomitas de maíz;pop corn;popcorn;canguil;crispetas;pororó;rosetas
+pastel de pescado narutomaki|narutomaki;naruto;pastel de pescado;kamaboko
+hielo raspado|raspado;granizado;kakigori;kakigōri;nieve raspada;granita;raspadilla
+flan|budín;pudín;pudding;pudin;natilla;flan de huevo
+magdalena|muffin;cupcake;queque;panquecito;pastelito
+tarta|pastel;torta;pie;pay;tartaleta
+baguette|baguete;barra de pan;pan francés;pan baguette
+paella|arroz con mariscos;paella valenciana
+mantequilla|manteca
+conserva|lata;enlatado;conservas;comida enlatada;alimento en conserva;lata de conserva
+té de burbujas|bubble tea;té con perlas;té de tapioca;té boba;boba tea;bubble milk tea
+cóctel|coctel;cocktail;trago;combinado
+champán|champagne;champaña;espumante;cava;vino espumoso
+whisky|güisqui;whiskey;wiski
+tetera|tetera
+ostra|ostión;ostion
+kebab|kebap;doner;shawarma;durum
+galleta de la fortuna|galleta china;galleta de la suerte;fortune cookie
+comida para llevar|para llevar;takeaway;take away;take-out;delivery
+comida|alimento;almuerzo;colación;comer;la comida
+pan naan|naan;pan indio;pan plano;pan de naan
+pastel de luna|mooncake;pastel lunar;pastel chino de luna;tarta de luna
+bebida tropical|coctel tropical;cóctel tropical;trago tropical;bebida exótica;jugo tropical
+refresco|gaseosa;soda;bebida;bebida gaseosa;cola;refresco de cola
+mate|yerba mate;infusión de mate;mate (infusión)
+piruleta|chupete;chupetín;paleta;chupachús;chupa chups;chupachups;chupetin;lollipop
+gelato|helado italiano;helado;helado artesanal
+judías|frijoles;porotos;alubias;habichuelas;fríjoles;caraotas;judía
+jarra de cerveza|jarra;jarro;pinta;jarra cervecera;vaso de cerveza;schop;chop;chopp;tarro;tarro de cerveza
+mandarina|clementina
+plátano|banana;banano;guineo;cambur;platano
+sandía|patilla;melón de agua;sandia
+uvas|uva;racimo de uvas
+fresa|frutilla;fresón
+melocotón|durazno;melocoton
+cerezas|cereza;guinda;guindas
+piña|ananá;ananas;pina;ananá
+melón|melon;cantalupo
+arándanos|arándano;blueberry;blueberries;mirtilo;mora azul;arandano
+tomate|jitomate
+maíz|choclo;elote;mazorca;jojoto;mazorca de maíz;maiz
+patata|papa
+boniato|camote;batata;papa dulce;batata dulce;moniato
+brócoli|brocoli;brécol;bróculi
+chile|ají;guindilla;chili;pimiento picante;chile picante;ají picante
+seta|hongo;champiñón;champinon;hongos;setas;callampa
+pimiento|pimentón;morrón;pimiento morrón;chile morrón;ají dulce
+aguacate|palta
+calabaza|zapallo;ayote;auyama;calabaza
+aceituna|oliva;aceitunas;olivas
+móvil|celular;teléfono móvil;teléfono celular;smartphone;cel;teléfono;fono
+ordenador|computador;computadora;pc;compu;portátil;laptop;notebook
+reloj de pulsera|reloj;reloj de muñeca;reloj pulsera
+despertador|reloj despertador;alarma
+cámara|camara;cámara fotográfica;cámara de fotos
+televisión|tele;televisor;tv
+auriculares|audífonos;cascos;headphones;audifonos
+bombilla|ampolleta;foco;bombillo;lamparita;lámpara;bombilla eléctrica
+linterna|lámpara;lámpara de mano;linterna eléctrica
+sofá|sillón;sofa;diván;canapé
+ducha|regadera;shower
+bañera|tina;bañadera;baño;jacuzzi
+váter|inodoro;retrete;taza;wc;excusado;sanitario;baño;servicio;water;wáter;taza del baño
+cepillo de dientes|cepillo dental;cepillo de muelas;cepillo
+jabón|jabon;pastilla de jabón;jabón de manos
+lápiz|lapiz;lápiz grafito;lápiz de mina;lápiz mina
+bolígrafo|boli;lápiz pasta;lápiz de pasta;pluma;lapicera;birome;esfero;esferográfico;bolí
+cuaderno|libreta;libreta de notas;bloc;block
+clip|sujetapapeles;presilla;clips;clip metálico
+bolso|cartera;bolsa;bolsa de mano;bolso de mano
+paraguas|sombrilla;paragua
+llave inglesa|llave ajustable;llave de tuercas;llave francesa;llave de ajuste
+dinero|plata;lana;guita;pasta;efectivo;cash;platita
+tarjeta de crédito|tarjeta;tarjeta bancaria;plástico
+caja|cajón;caja de cartón;cajita;box
+regalo|obsequio;presente;detalle;regalito
+globo|bomba;globito
+peluche|muñeco de peluche;osito de peluche;muñeco;felpa;oso de peluche
+vela|cirio;velón;candela;vela de cera
+medicina|medicamento;remedio;fármaco;farmaco;pastilla;píldora;pildora;droga
+cubo|balde;cubeta;tacho;cubo de agua
+cuchillo de cocina|cuchillo;cuchillo de chef;cuchillo cocinero;cuchillo de cocinero
+palillos|palillos chinos;palillos japoneses;hashi;palitos;palitos chinos
+jarrón|florero;vasija;jarro
+periódico|diario;prensa;periodico;gaceta
+carta|misiva;epistola;carta postal
+mapa|plano
+moneda|monedita;coin
+yen|yenes
+dólar|dolar;dólares
+billete|boleto;pasaje;ticket;tique;tiquete;boleto de viaje;pasaje de tren
+entrada|boleto;ticket;tiquete;tique;pase;localidad
+etiqueta|rótulo;marbete;tag
+chincheta|chinche;tachuela;pin
+imperdible|alfiler de gancho;alfiler de seguridad;seguro;alfiler;gancho;prendedor
+bola de cristal|esfera de cristal;bola mágica;bola de adivinar
+amuleto|talismán;talisman;amuleto de la suerte;omamori
+lazo|moño;listón;cinta;nudo
+sobre de año nuevo|otoshidama;sobre rojo;aguinaldo;sobre del año nuevo;regalo de año nuevo
+katana|espada japonesa;espada;sable japonés
+joya|alhaja;gema;piedra preciosa;diamante;joyel
+antena parabólica|parabólica;antena;antena satelital;antena de satélite;plato
+disquete|disquet;diskette;disco flexible;floppy
+casete|cassette;casette;cinta de audio;cinta
+proyector|proyector de vídeo;proyector de video;cañón;data;datashow;beam
+auricular|receptor;tubo;teléfono
+busca|buscapersonas;beeper;pager;bíper;localizador
+joystick|palanca de mando;palanca;mando;control de videojuegos;joystic
+bidón|barril;tambor;tanque;lata;cilindro
+enlace|link;vínculo;vinculo;hipervínculo
+tarjeta de visita|tarjeta de presentación;tarjeta personal;tarjeta profesional;meishi
+llave antigua|llave vieja;llave clásica
+gancho|garfio;colgador;hook
+pico|piqueta;zapapico;pico de minero
+herramientas|herramienta;útiles;utensilios;instrumentos
+matraz|frasco;erlenmeyer;frasco de laboratorio
+ADN|dna;ácido desoxirribonucleico
+recibo|ticket;boleta;comprobante;factura;tique;tiquete;comprobante de pago
+varita mágica|varita;varita de mago;vara mágica
+petardo|cohetón;cohete;traca
+bomba|explosivo;artefacto explosivo
+confeti|papel picado;papelitos;confetti;papeles de colores
+partitura|pentagrama;hoja de música;música;score
+reloj de arena|ampolleta;reloj arenero;arenero;clepsidra
+cronómetro|cronometro;stopwatch;temporizador;timer
+megáfono|megafono;altavoz;altoparlante;bocina;parlante
+carrete de película|rollo de película;carrete;rollo;film;rollo fotográfico;rollo de fotos
+trampa para ratones|ratonera;trampa;trampa para ratas;trampa de ratón;trampa para lauchas
+placa de Petri|placa petri;caja de Petri;cápsula de Petri;plato de Petri;petri
+sombrilla de playa|parasol;quitasol;sombrilla;parasol de playa;sombrilla de sol
+casa|hogar;vivienda;domicilio
+escuela|colegio;cole;liceo;instituto
+hospital|clínica;centro médico;sanatorio;policlínico
+tienda 24 horas|tienda de conveniencia;konbini;minimercado;minimarket;tienda 24h;tienda de 24 horas;kiosco;supermercado 24 horas;tienda abierta las 24 horas
+grandes almacenes|almacén;centro comercial;mall;shopping;tienda departamental;tienda por departamentos;departamental
+santuario sintoísta|santuario;santuario shinto;santuario sintoista;templo sintoísta;templo shinto;jinja
+templo budista|templo;monasterio;monasterio budista;oteru
+iglesia|templo cristiano
+fábrica|factoría;planta;industria;manufactura
+empresa|compañía;firma;corporación;sociedad;negocio;oficina
+playa|balneario
+camping|campin;acampada;campamento;zona de acampar
+noria|rueda de la fortuna;rueda gigante;rueda de chicago;rueda moscovita;rueda panorámica;rueda
+montaña rusa|montañas rusas;roller coaster;rollercoaster;coaster
+estadio|cancha;coliseo;recinto deportivo
+fuente|surtidor;fuente de agua;fuente ornamental
+ciudad|urbe;población
+parada de autobús|parada de bus;parada;paradero;paradero de micro;paradero de bus;parada de micro;parada de colectivo;parada de camión;parada de guagua;paradero de buses;parada del bus;parada del autobús;parada de ómnibus;parada de buses
+barbería|barberia;peluquería;barber;barbershop;barber shop;peluquería masculina;peluquería de hombres;peluquería de caballeros
+oficina de correos|correos;correo;oficina postal;oficina de correo;estafeta;sucursal de correos;agencia de correos;correo central
+gasolinera|bencinera;estación de servicio;estación de gasolina;grifo;bomba de gasolina;bomba de nafta;estación de nafta;surtidor;gasolinería;servicentro
+camino|ruta;vía;via;senda;sendero;calle;carretera
+moái|moai;estatua moái;estatua de rapa nui
+vías del tren|vías;vía férrea;vías férreas;rieles;vía del tren;vías del ferrocarril;línea ferroviaria;línea de tren;carril
+ruinas|restos;vestigios;ruina;edificio en ruinas
+tiovivo|carrusel;caballitos;calesita;carrousel;juego de caballitos
+cajero automático|cajero;atm;cajero de banco;cajero bancario
+ascensor|elevador;lift
+aguas termales|termas;baños termales;onsen;fuente termal;manantial termal;aguas calientes;fuentes termales;termales
+vista nocturna|vista de noche;paisaje nocturno;panorámica nocturna;vistas nocturnas;vista nocturna de la ciudad
+tienda de campaña|carpa;tienda;casa de campaña;carpa de camping
+coche|auto;carro;automóvil;automovil;vehículo
+autobús|bus;micro;colectivo;camión;guagua;ómnibus;omnibus;autocar;buseta;góndola
+coche de policía|patrulla;patrullero;auto de policía;carro de policía;radiopatrulla;vehículo de policía;coche patrulla;auto patrulla;patrulla policial;carro patrulla;móvil policial
+camión de bomberos|carro de bomberos;autobomba;bomba;camión bomba;coche de bomberos;carro bomba;auto bomba;máquina de bomberos
+camión|tráiler;troca;truck;camión de carga
+moto|motocicleta;motoneta
+bicicleta|bici;cleta
+patinete|scooter;patineta
+tren bala|shinkansen;tren de alta velocidad;ave;tren rápido
+metro|subte;subterráneo;tren subterráneo
+estación de tren|estación;estación de trenes;estación ferroviaria;estación de ferrocarril;terminal de tren;terminal ferroviaria
+avión|aeroplano;aeronave;avion;jet
+helicóptero|helicoptero
+cohete|nave espacial;cohete espacial;rocket
+barco|buque;nave;embarcación;navío;barca
+velero|barco de vela;bote de vela;yate
+canoa|piragua;kayak;bote
+teleférico|funicular;telesférico;telecabina;cablecarril;góndola;aerotranvía;cable carril
+monopatín|skateboard;skate;patineta;tabla de skate;tabla
+semáforo|luz;luces;luz de tráfico;luz de tránsito;semaforo
+ancla|áncora
+locomotora de vapor|tren de vapor;locomotora;máquina de vapor;tren a vapor;locomotora a vapor;máquina a vapor
+monorraíl|monorriel;monorail;monocarril
+tranvía|tranvia;tram
+scooter|motoneta;moto scooter;vespa
+lancha motora|lancha;bote a motor;lancha rápida;motora;lancha de motor;barca a motor;speedboat
+crucero|barco de crucero;trasatlántico;transatlántico;buque de crucero;barco crucero;crucero marítimo
+ferri|ferry;transbordador;barcaza;barco transbordador
+satélite|satelite;satélite artificial
+ovni|ufo;platillo volador;nave extraterrestre;nave alienígena;objeto volador no identificado
+paracaídas|paracaidas
+obras|construcción;trabajos;en construcción;obras viales;obras en la vía;trabajos en la vía;zona de obras;obra
+stop|alto;pare;señal de stop;señal de pare
+coche de carreras|auto de carreras;carro de carreras;bólido;auto de competición;coche deportivo;auto deportivo;fórmula uno;formula 1;monoplaza;coche de competición;carro de competición
+lluvia|chubasco;precipitación
+trueno|rayo;relámpago;truenos;estruendo
+arcoíris|arcoiris;arco iris
+tornado|torbellino;remolino
+fuego|lumbre;llama;llamas
+ola|oleaje;ola de mar
+planeta Tierra|tierra;la tierra;globo terráqueo;nuestro planeta;planeta
+volcán|volcan
+montaña|monte;cerro;sierra
+monte Fuji|fuji;el fuji;fujisan;fuji-san;volcán fuji;montaña fuji;fuji san;el monte fuji
+flor de cerezo|sakura;cerezo en flor;flor del cerezo;flores de cerezo;cerezo;cerezos en flor;sakuras
+rosa|rosas;rosal
+girasol|mirasol;tornasol;girasoles
+tulipán|tulipan;tulipanes
+hierba|césped;pasto;yerba;zacate;grama;pastizal
+arce|arce japonés;momiji;hoja de arce;acer;arce rojo
+palmera|palma
+cactus|cacto;cactos
+bambú|bambu;caña de bambú
+piedra|roca;canto;peña;pedrusco
+amanecer|alba;alborada;aurora;madrugada;el amanecer
+Vía Láctea|via lactea;la vía láctea;galaxia
+muñeco de nieve|hombre de nieve;muñeco nevado
+niebla|bruma;neblina;camanchaca
+viento|brisa;aire;ventisca
+planta de arroz|arrozal;arroz;planta del arroz;espiga de arroz;campo de arroz;cultivo de arroz
+brote|retoño;germen;renuevo;plántula;yema;tallo joven
+hibisco|hibiscus;flor de hibisco;cayena;rosa china
+ramo de flores|ramo;bouquet;buqué;ramillete;flores;manojo de flores
+loto|flor de loto
+luna llena|plenilunio
+estrella fugaz|meteoro;meteorito;estrella errante;fugaz
+cometa celeste|cometa;cometa espacial
+día despejado|despejado;día soleado;cielo despejado;día claro;buen tiempo;soleado;claro;día sin nubes
+tormenta|temporal;borrasca;tempestad
+montaña nevada|monte nevado;cerro nevado;montaña con nieve;cumbre nevada;pico nevado;montaña cubierta de nieve
+mundo|el mundo;globo;orbe
+Japón|japon;nippon;nihon
+tronco|leño;madero;rollizo;tronco de árbol
+concha|caracola;concha marina;concha de mar;valva
+atardecer|puesta de sol;ocaso;crepúsculo;anochecer;poniente;sunset
+nublado|cielo nublado;día nublado;nuboso;cubierto;encapotado;nubloso
+tifón|tifon;huracán;ciclón;typhoon
+temporada de lluvias|época de lluvias;estación de lluvias;temporada lluviosa;estación lluviosa;época lluviosa;monzón;tsuyu
+luna creciente|cuarto creciente;media luna;creciente;luna en creciente
+oreja|oído;pabellón auricular
+diente|muela;pieza dental;dientes
+cerebro|seso;encéfalo
+bebé|bebe;guagua;nene;rorro;lactante;crío;criatura;bebito
+pelo|cabello;cabellera;melena
+hombre|varón;señor;caballero;tipo
+mujer|señora;dama;fémina
+niño|chico;chiquillo;crío;muchacho;pibe;cabro;cabro chico;mocoso;nene;chavo;niño pequeño;chamo
+niña|chica;chiquilla;muchacha;piba;cabra;cabra chica;nena;chava;chama
+abuelo|abuelito;yayo;tata;papa grande;taita
+abuela|abuelita;yaya;mamá grande;nana
+policía|agente;agente de policía;carabinero;poli;oficial;oficial de policía;guardia;patrullero;paco
+médico|doctor;doctora;medico;galeno;facultativo;médica;medica;dr
+cocinero|cocinera;chef;cheff;maestro cocinero;cocinero profesional
+profesor|profesora;maestro;maestra;docente;profe;educador;educadora;catedrático
+apretón de manos|saludo de manos;estrechón de manos;estrechar la mano;apretón;saludo
+aplauso|aplausos;palmas;aplaudir;ovación;palmadas
+oración|rezo;plegaria;súplica;rezar;orar;ruego;rezos
+signo de paz|paz;signo de la paz;señal de paz;símbolo de paz;victoria;v de victoria;gesto de paz;peace
+pulgar arriba|like;me gusta;pulgar hacia arriba;dedo pulgar arriba;pulgar en alto;buena;bien hecho
+huellas|pisadas;huella;huellas de pasos;rastro;pasos;pisada
+sonrisa|sonriendo;sonreír;cara sonriente;carita feliz;cara feliz;risa
+lágrimas|lagrimas;llanto;lágrima;lloro;llorar
+resfriado|gripe;catarro;constipado;resfrío;gripa;gripe común
+mascarilla|barbijo;tapabocas;cubrebocas;máscara;mascara;cubreboca;mascarilla médica;mascarilla quirúrgica;tapaboca
+beso|besito
+anciano|viejo;mayor;persona mayor;adulto mayor;anciana;tercera edad;persona de la tercera edad;abuelo
+estetoscopio|fonendoscopio
+inyección|inyeccion;pinchazo;vacuna;jeringa;jeringuilla
+tirita|curita;vendita;parche;apósito;band aid;bandita;banda adhesiva
+sudor|transpiración;sudoración
+niño o niña|niño;niña;niño/a;niño/niña;chico;chica;crío;infante;menor;pequeño;pequeña;cabro chico
+persona|individuo;ser humano
+hurra|viva;vítor;banzai;vivas
+masaje|masajes;masajear;masaje terapéutico
+caminar|andar;pasear;ir a pie;caminata
+estar de pie|estar parado;parado;de pie;estar en pie;ponerse de pie;levantarse;estar levantado
+selfi|selfie;autofoto;autorretrato;foto de uno mismo
+puño|puño cerrado;mano cerrada
+vale|ok;okey;okay;de acuerdo;bien;perfecto;listo;dale;bueno;genial;claro;entendido
+pulmón|pulmon;pulmones
+corazón órgano|corazón;corazon;órgano del corazón
+dormir|descansar;dormirse;echarse a dormir;pernoctar
+ensueño|sueño;sueños;fantasía;ilusión;soñar
+camiseta|polera;remera;playera;franela;t-shirt;tshirt;t shirt;polo;camisetas
+vaqueros|jeans;jean;tejanos;pantalón vaquero;pantalones vaqueros;pantalón de mezclilla;pantalones de mezclilla;mezclilla;bluyines;blue jeans
+vestido|traje
+kimono|quimono
+abrigo|chaquetón;sobretodo;tapado;gabán;chaqueta;parka;abrigo largo
+bufanda|pañuelo;chalina;cuello
+calcetines|medias;calcetas;calcetín;soquetes;calcetin
+zapatillas|zapatos deportivos;tenis;deportivas;sneakers;zapatos de deporte;zapatillas deportivas;championes;calzado deportivo;zapatilla;zapatos
+tacones|tacos;zapatos de tacón;zapatos de tacones;tacones altos;zapatos de taco;tacos altos;stilettos;zapatos de taco alto
+botas|botines;botín;bota
+sombrero|chupalla
+gorra|gorro;cachucha;visera;gorra de béisbol;jockey;jóquey;cap
+gafas|lentes;anteojos;espejuelos
+gafas de sol|lentes de sol;anteojos de sol;lentes oscuros;gafas oscuras;lentes negros;gafas solares;anteojos oscuros
+anillo|sortija;argolla;aro
+monedero|billetera;cartera;portamonedas;porta monedas;bolsa de monedas
+mochila|morral;mochila escolar;backpack
+bañador|traje de baño;malla;vestido de baño;bikini;calzoneta;trusa;ropa de baño;traje baño
+sandalias|chancletas;ojotas;chancleta;sandalia;chanclas;chancla
+pantalón corto|pantalones cortos;short;shorts;bermudas;bermuda
+bata blanca|bata;bata de laboratorio;bata de médico;guardapolvo blanco;delantal blanco;guardapolvo
+sombrero de copa|chistera;sombrero alto;sombrero de copa alta;galera;sombrero de mago;sombrero de gala
+blusa|camisa
+pintalabios|labial;lápiz labial;rouge;barra de labios;lápiz de labios;carmín;lipstick
+esmalte de uñas|pintauñas;laca de uñas;barniz de uñas;esmalte;pintura de uñas
+neceser|cosmetiquero;necesser;bolsa de aseo;estuche de aseo;bolsito;bolso de aseo;pouch;estuche;bolsa de cosméticos;cosmetiquera
+bolsa de compras|bolsa;bolsa de la compra;bolsa de supermercado;bolsa de tienda;bolsa de papel;bolsa de plástico
+zapatos de cuero|zapatos;zapatos formales;zapatos de vestir;calzado de cuero;zapatos de piel
+bailarinas|zapatos planos;balerinas;flats;zapatos bajos;chatas
+botas altas|botas largas;botas de caña alta;botas de goma;botas de lluvia;botas de agua;botas impermeables
+gafas de protección|gafas de seguridad;lentes de seguridad;lentes de protección;antiparras;gafas protectoras;googles;goggles;gafas de laboratorio;lentes protectores;anteojos de protección
+fútbol|futbol;balompié;soccer
+baloncesto|básquetbol;basquetbol;básquet;basket;basketball
+béisbol|beisbol;baseball
+voleibol|vóleibol;vóley;volley;volleyball;balonvolea;voley
+ping-pong|tenis de mesa;pingpong;ping pong;pimpón
+bádminton|badminton
+boxeo|pugilismo
+judo|yudo
+natación|natacion;nadar;nado
+esquí|esqui;esquiar
+patinaje|patinar;patinaje sobre hielo
+pesca|pescar
+videojuego|videojuegos;juego de video;juego de vídeo;juego;video juego;gaming
+dado|dados
+diana|blanco;objetivo;diana de dardos
+puzle|rompecabezas;puzzle;juego de armar
+pintura|cuadro;dibujo;arte;ilustración;obra de arte
+teatro|obra;obra de teatro;drama;función
+película|filme;cine;film;peli;movie;largometraje
+tambor|taiko;tambor japonés
+violín|violin
+música|musica
+Navidad|navidad;las navidades;fiestas navideñas;navidades
+fuegos artificiales|fuegos de artificio;pirotecnia;fuegos pirotécnicos;juegos pirotécnicos;cohetes;castillo de fuegos;fuegos
+campanilla de viento|carillón;carrillón;móvil de viento;campanas de viento;campanilla;campanillas de viento;furin;carillón de viento;campana de viento;campanilla del viento
+banderín de carpa|koinobori;banderín de carpas;banderola de carpa;banderines de carpa;carpas koinobori;carpas de tela;manga de carpa;carpa de tela;bandera de carpa;serpentina de carpa
+muñecas hina|hina matsuri;muñecas;muñecas japonesas;muñecas de hina;hina;muñecas de las niñas;festival de muñecas;muñecas del hinamatsuri
+bandera|pabellón;enseña;estandarte
+trofeo|copa;premio;galardón;copa de campeón;trofeo de campeón
+graduación|graduacion;egreso;titulación;ceremonia de graduación;fin de estudios
+cometa|volantín;barrilete;papalote;chiringa;papagayo;cachirulo;pandorga;chichigua
+fiesta|party;celebración;festejo;pachanga;jarana;carrete
+cumpleaños|cumple;cumpleaño;natalicio
+cartas|naipes;baraja;juego de cartas;naipe
+mahjong|mahyong;mah-jong;mahjongg
+bolos|boliche;bowling;boleras;bolera
+snowboard|tabla de nieve;snow;esquí de tabla
+surf|surfing;surfeo;surfear
+remo|remar;canotaje
+escalada|escalar;alpinismo;escalamiento;trepar;trepa
+ciclismo|bicicleta;andar en bici;pedalear
+pesas|levantamiento de pesas;halterofilia;gimnasio;mancuernas;fierros
+fotografía|fotografia;foto;fotos;fotografías
+vídeo|video
+micrófono|microfono;mic;micro
+saxofón|saxofon;saxo;saxófono
+adorno de año nuevo|kadomatsu;decoración de año nuevo;adorno del año nuevo;adorno de pino y bambú;adorno de bambú
+contemplar la luna|ver la luna;tsukimi;observar la luna;mirar la luna;admirar la luna;contemplación de la luna
+brindis|brindar;chinchín;chin chin;salud;cheers
+fútbol americano|futbol americano;football;american football
+rugby|rugbi
+billar|pool
+hockey sobre hielo|hockey;hockey hielo;hockey en hielo
+críquet|cricket;criquet
+portería|arco;meta;puerta;gol;marco
+gimnasia|gimnasia artística;gimnasia deportiva;gym
+balonmano|handball;hándbol;handbol;balón mano
+waterpolo|polo acuático;water polo;polo de agua
+bici de montaña|mountain bike;bicicleta de montaña;mtb;bicicleta montañera
+carreras de caballos|hípica;carrera de caballos;hipódromo;turf;carreras hípicas
+patines|patines en línea;rollers;patines de ruedas;patines sobre ruedas;patín
+tragaperras|tragamonedas;máquina tragamonedas;maquinita;máquina de juego;slot;tragaperra
+acordeón|acordeon
+yoyó|yoyo;yo-yo;yo yo
+bombero|bombera
+agricultor|campesino;labrador;granjero;agricultora;labriego;campesina;chacarero
+piloto|aviador;piloto de avión;aviadora
+astronauta|cosmonauta
+científico|científica;investigador;investigadora;sabio;cientifico
+programador|programadora;desarrollador;desarrolladora;informático;informática;developer;dev
+carpintero|carpintera;ebanista
+mecánico|mecánica;mecanico;técnico mecánico;mecánico automotriz
+oficinista|empleado de oficina;empleada de oficina;trabajador de oficina;trabajadora de oficina;administrativo;administrativa;empleado;empleada;empleado administrativo;empleada administrativa;funcionario;funcionaria;secretario;secretaria;office worker;asalariado;asalariada
+detective|investigador;investigadora;detective privado
+guardia real|guardia;guardia del rey;guardia de palacio;guardia imperial;guardián;centinela;guardia de honor
+superhéroe|superheroe;héroe;superhéroes;superheroína;superheroina
+mago|brujo;hechicero;ilusionista;prestidigitador;wizard
+cantante|vocalista;cantor;cantora;artista;intérprete
+juez|jueza;magistrado;magistrada
+enfermera|enfermero
+novio|prometido;pareja;pololo;polola
+novia|prometida;pareja;polola;pololo
+estudiante|alumno;alumna;colegial;universitario;universitaria;escolar;estudiantes
+Papá Noel|santa claus;santa;san nicolás;viejito pascuero;viejo pascuero;papa noel;noel;santaclós
+fantasma|espectro;aparecido;espíritu;alma en pena;ánima;aparición;fantasmas
+extraterrestre|alienígena;alien;marciano;et;e.t.;ser de otro planeta
+ogro oni|oni;ogro;demonio japonés;demonio oni;diablo japonés;ogro japonés
+tengu|demonio tengu;duende tengu
+robot|autómata;androide
+obrero|operario;trabajador;obrera;operaria;trabajador de fábrica;peón;empleado de fábrica;operario de fábrica
+villano|malo;antagonista;bandido;malvado;villana;canalla
+elfo|elfa
+genio de la lámpara|genio;genio de lámpara;yinn;djinn;jinn
+zombi|zombie;muerto viviente
+payaso|clown;payasa;bufón
+ángel|angel;angelito
+demonio|diablo;satán;satanás
+calavera|esqueleto;cráneo;cabeza de muerto;osamenta;calaca
+corredor|corredora;runner;atleta;maratonista
+bailarín|bailador;danzante;danzarín
+bailarina|bailadora;danzarina;ballerina
+malabarista|malabares;juggler
+abogado|abogada;letrado;letrada;jurista
+escritor|escritora;autor;autora;novelista;literato
+periodista|reportero;reportera;informador;corresponsal
+soldado|militar;guerrero
+bruja|hechicera;maga
+condecoración|medalla;distinción;honor;galardón;insignia
+cesta|canasta;canasto;cesto;cesta de ropa
+extintor|matafuegos;extinguidor;extintor de incendios
+escalera de mano|escalera;escalerilla;escalera portátil;escalera de tijera;escalera plegable
+grifo|llave;canilla;pila;caño;llave de agua;grifo de agua;toma de agua
+timbre|campanilla;campana;timbre de la puerta;portero eléctrico;zumbador
+enchufe|toma;tomacorriente;toma corriente;toma de corriente;clavija;ficha;enchufe de pared;contacto
+pila|batería;bateria;baterías;pilas
+reloj de mesa|reloj de sobremesa;reloj de escritorio;reloj;reloj de salón
+cuadro|lámina;pintura;retrato;marco;cuadro de pared;cuadro colgado
+champú|shampoo;shampú
+papel higiénico|papel de baño;papel de váter;papel de wc;papel confort;papel sanitario;papel de inodoro;rollo de papel higiénico;toilet paper;papel toilette;rollo de papel
+maquinilla de afeitar|rasuradora;máquina de afeitar;hoja de afeitar;navaja;rastrillo;afeitadora;cuchilla de afeitar;maquinilla;máquina de rasurar;cuchilla;navaja de afeitar
+carrito de la compra|carrito de compras;carro de compras;carrito;carrito del supermercado;carro del supermercado;chango;changuito;carro de supermercado
+papelera|basurero;cubo de basura;tacho de basura;caneca;bote de basura;cesto de basura;cesto;tacho;papelero;contenedor de basura;canasto de basura
+maleta|valija;equipaje;maletón
+maceta|tiesto;macetero;matera;pote;maceta de flores
+futón|futon;colchón japonés;colchoneta;cama japonesa
+farolillo|farol;linterna;lampión;farolito;lámpara de papel;farol de papel;linterna de papel
+teléfono|fono;teléfono fijo;aparato;telefono
+cuenco de arroz|bol;tazón;tazon;cuenco;bowl;plato de arroz;cuenco para arroz;tazón de arroz
+candado|cerrojo;cerradura
+caja de herramientas|caja de herramienta;cajón de herramientas;maletín de herramientas;caja de útiles;caja de utensilios
+sierra|serrucho;sierra de mano;serrucho de mano
+destornillador|desatornillador;atornillador;desarmador;screwdriver
+engranaje|rueda dentada;piñón;engranajes;engrane;mecanismo
+lana|estambre;hilo de lana;madeja;hilado;ovillo
+biberón|mamadera;tetero;pacha;botella de bebé
+libro de texto|libro escolar;texto escolar;manual;texto;manual escolar;libro de clase;libro de estudio;libro del colegio
+marcapáginas|separador;punto de lectura;marcador;señalador;marcador de libros;marca páginas;marcador de páginas;separalibros
+ceras de colores|crayones;crayolas;lápices de cera;ceras;pinturas de cera;colores de cera;crayón;crayola;cera de colores
+pincel|brocha;pincelito
+pluma estilográfica|pluma;pluma fuente;estilográfica;lapicera fuente;plumín;pluma de tinta;fuente
+archivador|carpeta;fichero;clasificador;folder;archivero;carpeta archivadora;archivador de anillas
+gráfico|gráfica;diagrama;grafico;chart
+escuadra|cartabón;escuadra de dibujo;regla escuadra;triángulo
+ábaco|abaco;soroban
+lupa|lente de aumento;cristal de aumento;lente
+ratón de ordenador|ratón;mouse;ratón de computadora;ratón del ordenador;ratón de pc;ratón de computador
+correo electrónico|email;e-mail;correo;mail;imeil;mensaje electrónico;correo digital
+buzón|casilla;buzon;cajón de correo;buzón de correos;casilla postal
+agenda|libreta;planificador;cuaderno de notas;agenda de bolsillo
+pergamino|rollo;manuscrito;rollo de papel;papiro
+números|numeros;cifras;dígitos;numeración
+suma|adición;sumar;adicion;más;signo más
+resta|sustracción;restar;sustraccion;menos;signo menos;substracción
+multiplicación|multiplicacion;multiplicar;por;producto;veces
+división|division;dividir;cociente
+cruz de incorrecto|cruz;equis;x;incorrecto;mal;error;tachado;aspa;equivocado;falso;no
+círculo de correcto|círculo;circulo;correcto;bien;acierto;aro;ok;sí;si;verdadero
+pregunta|interrogante;cuestión;consulta;duda
+conversación|conversacion;charla;diálogo;dialogo;plática;platica;conversa;chat
+tubo de ensayo|probeta;tubo;tubo de laboratorio;tubo de prueba;tubito de ensayo
+medalla|medallón;condecoración;presea;distinción;galardón
+primer puesto|primer lugar;primero;el primero;número uno;número 1;campeón;medalla de oro;oro;ganador;puesto uno;primera posición;lugar uno
+nota perfecta|puntaje perfecto;diez;10;nota máxima;sobresaliente;cien;100;puntuación perfecta;puntuación máxima;calificación perfecta;calificación máxima;máxima puntuación;puntaje máximo;siete;7;un siete
+rojo|colorado
+marrón|café;castaño;color café;color marrón;pardo
+morado|violeta;púrpura;purpura;lila;violáceo
+naranja|anaranjado;color naranja;naranjo
+triángulo|triangulo
+arriba|encima;sobre;hacia arriba;alto
+abajo|debajo;bajo;hacia abajo
+izquierda|izquierdo;a la izquierda
+derecha|derecho;a la derecha
+lado|costado;flanco;al lado;horizontal;lateral;a un lado
+con calor|acalorado;acalorada;calor;tener calor;caluroso;calurosa;con mucho calor;sofocado;sofocada;estar con calor
+con frío|friolento;frío;tener frío;congelado;con mucho frío;helado;aterido;estar con frío;congelada;helada
+delicioso|rico;sabroso;exquisito;sabrosa;deliciosa;rica;apetitoso;bueno;buenísimo
+somnoliento|con sueño;sueño;adormilado;soñoliento;somnolienta;adormilada;sueñoso;tener sueño;con mucho sueño
+enfadarse|enojarse;enojado;enfadado;enfado;enojo;molestarse;cabrearse;rabiar;enfurecerse;enfurecido;molesto;enfadada;enojada
+triste|apenado;apenada;pena;tristeza;afligido;afligida;melancólico;melancólica;decaído;decaída;pesaroso
+contento|feliz;alegre;contenta;satisfecho;satisfecha;dichoso;dichosa;gozoso;encantado;encantada
+asustado|asustada;miedo;con miedo;temeroso;temerosa;espantado;espantada;aterrado;aterrada;atemorizado;atemorizada;asustadizo;tener miedo
+avergonzado|avergonzada;vergüenza;apenado;apenada;con vergüenza;corrido;cortado;cortada;abochornado;abochornada;sonrojado;sonrojada
+difícil|dificil;complicado;duro;arduo;complejo;complicada;dura;trabajoso
+fácil|facil;sencillo;simple;sencilla
+grande|enorme;gran;amplio;extenso;inmenso;gigante;grandote
+pequeño|chico;chica;chiquito;chiquita;pequeña;diminuto;menudo;minúsculo;mini;chiquitito
+largo|extenso;larga;prolongado;alargado;extendido
+rápido|veloz;rápida;rapido;ligero;pronto;ágil;acelerado
+nuevo|nueva;reciente;novedoso;novedosa;flamante;recién;moderno;estrenado
+malo|mala;pésimo;horrible
+limpio y bonito|limpio;limpia;bonito;bonita;lindo;linda;hermoso;hermosa;bello;bella;pulcro;pulcra;aseado;aseada;precioso;preciosa
+adorable|lindo;linda;mono;mona;tierno;tierna;encantador;encantadora;bonito;bonita;cute;precioso;preciosa;lindura
+débil|flojo;floja;frágil;endeble;debil;delicado;delicada;enclenque
+ruidoso|ruidosa;escandaloso;escandalosa;bullicioso;bulliciosa;estruendoso;fuerte;alto
+silencioso|silenciosa;callado;callada;tranquilo;tranquila;silente;mudo;muda;quieto;quieta;sosegado
+luminoso|luminosa;brillante;claro;clara;iluminado;iluminada;alumbrado;radiante;lleno de luz
+oscuro|oscura;sombrío;sombría;tenebroso;tenebrosa;lúgubre;sin luz;a oscuras
+hambriento|hambrienta;con hambre;hambre;famélico;famélica;muerto de hambre;muerta de hambre;tener hambre;estar con hambre
+cansado|cansada;agotado;agotada;fatigado;fatigada;exhausto;exhausta;rendido;rendida;molido;molida;reventado;reventada;cansancio
+enérgico|energético;enérgica;con energía;activo;activa;vital;sano;sana;vigoroso;vigorosa;dinámico;dinámica;animoso;animosa;pila;lleno de energía;saludable
+increíble|increible;genial;fantástico;fantástica;sorprendente;impresionante;estupendo;estupenda;asombroso;asombrosa;espectacular;alucinante;flipante;bacán;buenísimo;tremendo;guau;wow
+adorar|amar;encantar;querer mucho;idolatrar;encantarle;gustar mucho;me encanta;lo adoro;adoración
+guay|chulo;chula;genial;cool;molón;chévere;chevere;bacán;bacan;padre;buena onda;buenaonda;brutal;mola;copado;copada;piola
+amable|simpático;simpática;gentil;cariñoso;cariñosa;atento;atenta;cordial;bondadoso;bondadosa;afable;bueno;buena;buena onda
+asqueroso|asquerosa;asco;repugnante;horrible;nauseabundo;fuchi;guácala;guacala;asquiento;que asco;qué asco
+sorpresa|sorprendido;sorprendida;asombro;asombrado;asombrada;sorpresivo
+complicado|complicada;difícil;complejo;compleja;enredado;enredada;duro;dura;lío;enrevesado;embrollado
+reír|reírse;risa;reir;carcajearse;reirse
+felicidades|enhorabuena;felicitaciones;felicito;felicitar;muchas felicidades;congratulaciones
+listo|lista;inteligente;sabio;sabia;sagaz;astuto;astuta;vivo;viva;avispado;avispada;brillante
+pobrecito|pobre;pobrecita;pobrecillo;pobrecilla;lástima;lastimoso;ay pobre;qué pena;pobrecitos
+frustrante|frustrado;frustrada;frustración;rabia;rabioso;rabiosa;indignante;mortificante;impotencia
+raro|rara;extraño;extraña;curioso;curiosa;peculiar;excéntrico;excéntrica;raruno;estrafalario
+mareo|mareado;mareada;vértigo;mareos;aturdimiento
+Tokio|tokyo
+Prefectura de Tokio|prefectura de tokyo;tokyo;tokio
+Kioto|kyoto
+Prefectura de Kioto|prefectura de kyoto;kyoto;kioto
+gato de la suerte|gato de la fortuna;gato de la buena suerte;maneki neko;maneki-neko;gato japonés de la suerte;gato saludador;gato que saluda;gato afortunado;gato de la prosperidad;gato de la riqueza
+shiba inu|shiba;perro shiba;perro shiba inu;shibainu;perro japonés
+carpa koi|koi;carpa;carpa japonesa;carpa de colores;carpas koi;nishikigoi
+macaco japonés|macaco;mono japonés;mono de nieve;macaco de nieve;macaco de la nieve;snow monkey;mono
+hanafuda|cartas hanafuda;naipes japoneses;cartas de flores;cartas japonesas;naipes hanafuda;baraja japonesa;baraja de flores;naipes de flores;cartas florales
+bengala|bengala de mano;fuego artificial de mano;chispero;luces de bengala;sparkler;senko hanabi;senkō hanabi;chispita;estrellita;estrellitas;fuegos de mano;luz de bengala;fuego de bengala;bengalas
+muñeca kokeshi|kokeshi;muñeca japonesa;muñeca de madera;muñeca;muñeca tradicional;muñeca de madera japonesa
+baño público|sento;sentō;baños públicos;baño termal público;baño comunitario;baño japonés;baño de agua caliente;casa de baños;baños;baño colectivo;termas públicas
+sumo|lucha sumo;luchador de sumo;sumotori;rikishi;lucha japonesa
+rosario budista|rosario;juzu;rosario japonés;cuentas budistas;mala;collar de cuentas;collar budista;mala budista;rosario de oración;cuentas de oración;mala de oración;cuentas de rezo;rosario de cuentas
+pueblo|aldea;villa;pueblito;poblado;caserío;localidad;villorrio
+samurái|samurai;guerrero japonés
+cedro japonés|cedro;sugi;criptomeria;cryptomeria;cedro del japón;cedro japones;cedro de japón;árbol sugi;cedro sugi
+salida del sol|amanecer;alba;aurora;madrugada;sol naciente;hinode;sol saliendo;amanecida;alborada
+verano|estío;temporada de verano
+otoño|otono
+caligrafía|caligrafia;escritura;shodo;shodō;arte de escribir;caligrafía japonesa
+origami|papiroflexia;doblado de papel;papel doblado;arte del papel;plegado de papel;pajaritas de papel;pajarita
+reverencia|inclinación;saludo;venia;ojigi;saludo japonés;inclinación de cabeza;cortesía
+tatami|estera;estera japonesa;suelo de tatami;alfombra japonesa;tatamis
+yukata|kimono de verano;quimono de verano;bata japonesa;kimono ligero;quimono ligero;kimono de algodón;quimono de algodón;kimono veraniego
+reciclaje|reciclado;reciclar
+prohibido fumar|no fumar;prohibición de fumar;no se puede fumar;se prohíbe fumar;zona de no fumadores;no fumadores;prohibido el tabaco;no fume;no fumen
+prohibición|prohibido;prohibida;veto;no permitido;restricción;proscripción
+atención|cuidado;aviso;precaución;advertencia;peligro;atencion;alerta;ojo
+socorro|ayuda;auxilio;sos;s.o.s.;ayúdenme;ayudame;ayúdame
+silla de ruedas|sillón de ruedas;silla para discapacitados;silla de discapacitado;accesibilidad;acceso para discapacitados;discapacidad;minusválido;movilidad reducida
+aparcamiento|estacionamiento;parking;parqueadero;parqueo;cochera;playa de estacionamiento;garaje;garage;aparcadero;park;zona de estacionamiento
+información|info;informacion;datos;oficina de información;atención al cliente
+completado|terminado;terminada;hecho;hecha;completo;completa;listo;lista;finalizado;finalizada;acabado;acabada;cumplido;cumplida;culminado;concluido;concluida;check;ok;verificado
+explosión|explosion;estallido;detonación;detonacion;bum;boom;reventón;estruendo;explotar
+girar|dar vueltas;rotar;rodar;voltear;dar la vuelta;virar;gira;giro
+Prefectura de Hokkaidō|hokkaido;prefectura de hokkaido
+Torre de Tokio|tokyo tower;torre tokyo;torre de tokyo
+Tokyo Skytree|skytree;tokio skytree;torre skytree;tokyo sky tree
+estación de Tokio|estación tokyo;tokyo station;estación de tokyo
+Palacio Imperial|palacio imperial de tokio;palacio del emperador;kokyo;kōkyo;palacio imperial de tokyo
+santuario Meiji|meiji jingu;santuario meiji;meiji-jingu;meijijingu;meiji
+Kinkaku-ji|pabellón dorado;templo del pabellón dorado;kinkakuji;templo kinkaku;kinkaku ji
+Ginkaku-ji|pabellón de plata;templo del pabellón de plata;ginkakuji;templo ginkaku;ginkaku ji
+Kiyomizu-dera|kiyomizudera;templo kiyomizu;kiyomizu;kiyomizu dera
+Fushimi Inari|fushimi inari taisha;santuario fushimi inari;fushimi-inari;fushimi
+Tōdai-ji|todaiji;templo todai;templo tōdai;todai ji
+Hōryū-ji|horyuji;horyu-ji;templo horyu;horyu ji
+castillo de Himeji|himeji-jo;himeji jo;castillo himeji;castillo de la garza blanca;himeji
+castillo de Osaka|osaka-jo;osaka jo;castillo osaka;castillo de ōsaka
+Cúpula de la Bomba Atómica|cúpula de genbaku;genbaku dome;domo de genbaku;cúpula atómica;cúpula de hiroshima;domo de hiroshima;genbaku;domo de la bomba atómica;edificio de la cúpula de la bomba atómica
+Gran Buda de Kamakura|gran buda;buda de kamakura;daibutsu;kamakura daibutsu
+jardín Kenrokuen|kenroku-en;kenrokuen;jardín kenroku-en;jardines kenrokuen;kenroku en
+acuario Churaumi|churaumi;acuario de okinawa;acuario churaumi;churaumi aquarium
+dunas de Tottori|dunas tottori;dunas de arena de tottori;duna de tottori;sakyu
+mar interior de Seto|mar de seto;mar interior;seto inland sea;mar de seto interior
+mar de Japón|mar del japón;mar de japon
+océano Pacífico|pacífico;pacifico;océano pacifico;el pacífico
+Alpes japoneses|alpes de japón;alpes japones;alpes japonés;alpes del japón
+río Tone|tone;río tone
+presa de Kurobe|represa de kurobe;dique kurobe;presa kurobe;embalse de kurobe;kurobe dam;represa kurobe
+camino Kumano Kodō|kumano kodo;kumano kodō;ruta kumano;peregrinación kumano;camino de kumano
+lago Biwa|biwako;lago biwa
+lago Kawaguchi|kawaguchiko;kawaguchi;lago kawaguchi
+monte Aso|aso;monte aso;volcán aso
+Sakurajima|sakurajima;isla sakurajima;volcán sakurajima
+santuario de Ise|ise jingu;ise-jingu;ise jingū;gran santuario de ise
+Dōgo Onsen|dogo onsen;onsen dogo;termas de dogo
+castillo de Matsumoto|matsumoto-jo;matsumoto jo;castillo matsumoto;castillo del cuervo;castillo de matsumoto
+castillo de Shuri|shuri-jo;shuri jo;castillo shuri;castillo de shurijo
+Tsūtenkaku|tsutenkaku;torre tsutenkaku
+Dōtonbori|dotonbori;dōtonbori;canal dotonbori
+Asakusa|asakusa;templo asakusa;sensoji
+Shibuya|shibuya;cruce de shibuya
+isla de Honshū|honshu;honshū;isla honshu;isla de honshu
+isla de Kyūshū|kyushu;kyūshū;isla kyushu;isla de kyushu
+isla de Shikoku|shikoku;isla shikoku
+Región de Kantō|kanto;región kanto;región del kantō
+Región de Kinki|kinki;región kinki;kansai;región del kinki
+Región de Tōhoku|tohoku;región tohoku;región del tōhoku
+Región de Chūbu|chubu;región chubu
+zona de Kansai|kansai;región de kansai;zona kansai
+gofre|waffle;wafle;wafles;gofres
+pretzel|brezel;pretzels
+bagel|bagels;rosca de pan
+burrito|wrap;burrito mexicano
+calamar|chipirón;jibia;calamares;luria
+pez|pescado;pececito;pescadito
+café|cafe;cafecito;espresso;café solo
+té|te;infusión;té caliente
+dinosaurio|dino;dinosaurios
+orangután|orangutan
+tejón|tejon
+banco|entidad bancaria;caja
+reloj|reloj de pared;reloj de mano
+jardín|huerto
+karaoke|karaoque
+CD|disco compacto;disco
+búfalo|bufalo;búfalo de agua
+carnero|morueco
+pintor|pintora;artista pintor
+vampiro|vampira
+hacha|hachuela
+imán|iman;magneto
+radio|aparato de radio;radiorreceptor
+</script>
 <script type="text/plain" id="parts">
 # nivel|uso JP|uso ES|frase JP ([] = hueco)|respuestas JP (;)|frase ES ([] = hueco)|respuestas ES (;)|trampas JP|trampas ES
 1|wa_topic|-|私:わたし [] 学生:がくせい です|は|-|-|を に で
@@ -1734,9 +2461,9 @@ let G=null,tm=null;const clr=()=>{clearInterval(tm);tm=null;G=null};
 const hearts=n=>"❤️".repeat(n)+"🖤".repeat(3-n);
 const chip=(k,v,l,on)=>`<button class="f ${on?"on":""}" data-a="chip" data-k="${k}" data-v="${v}">${l}</button>`;
 const tog=(k,l)=>`<button class="f ${C[k]?"on":""}" data-a="tg" data-k="${k}">${l}</button>`;
-function stats(){$("st").innerHTML=`<span class="pill">⭐ ${S.xp} XP</span><span class="pill">🃏 ${ALL.length} tarjetas</span><span class="pill">🎯 ${S.seen} jugadas</span>`}
+function stats(){$("st").innerHTML=`<span class="pill" title="XP" aria-label="XP">⭐ <b>${S.xp}</b></span><span class="pill" title="Tarjetas" aria-label="Tarjetas">🃏 <b>${ALL.length}</b></span><span class="pill" title="Jugadas" aria-label="Jugadas">🎯 <b>${S.seen}</b></span>`}
 /* ── Inicio ── */
-function home(){clr();stats();$("app").innerHTML=`<div class="stats"><button class="f sm" data-a="tgc">📚 Categorías <b>▾</b></button></div><div class="stats cats" id="cp" hidden>${Object.keys(CT).map(k=>`<span class="pill" style="border-color:${CT[k][1]}">${CT[k][2]} ${CT[k][0]} <b>${ALL.filter(x=>x.c==k).length}</b></span>`).join("")}</div><h2 class="sec">ELIGE UN JUEGO</h2><div class="games">${GAMES.map(g=>`<button class="g" ${g.soon?"disabled":`data-a="game" data-v="${g.id}"`} style="--cc:${g.soon?"var(--mut)":g.id=="memo"?"#2a5d8f":"var(--red)"}" ><span class="gi">${g.ico}</span><b>${g.name}</b><small>${g.desc}</small><i class="tag">${g.tag}</i></button>`).join("")}</div>`}
+function home(){clr();stats();$("app").innerHTML=`<div class="stats"><button class="f sm" data-a="tgc">📚 Categorías <b>▾</b></button></div><div class="stats cats" id="cp" hidden>${Object.keys(CT).map(k=>`<span class="pill" style="border-color:${CT[k][1]}" title="${CT[k][0]}" aria-label="${CT[k][0]}">${CT[k][2]} <b>${ALL.filter(x=>x.c==k).length}</b></span>`).join("")}</div><h2 class="sec">ELIGE UN JUEGO</h2><div class="games">${GAMES.map(g=>`<button class="g" ${g.soon?"disabled":`data-a="game" data-v="${g.id}"`} style="--cc:${g.soon?"var(--mut)":g.id=="memo"?"#2a5d8f":"var(--red)"}" ><span class="gi">${g.ico}</span><b>${g.name}</b><small>${g.desc}</small><i class="tag">${g.tag}</i></button>`).join("")}</div>`}
 /* ── Ajustes ── */
 function setup(g){clr();C.g=g;if(g=="frase")return setupFr();if(g=="dict")return setupDi();if(g=="traz")return setupTz();if(g=="part")return setupPt();const n=pool().length,need=g=="memo"?C.pairs:8;let h=`<div class="panel"><div class="em" style="--cc:var(--red)">${g=="memo"?"🧩":"🎴"}</div><h2>${g=="memo"?"Parejas":"Flashcards"}</h2>`;
 if(g=="flash")h+=`<p class="lb">MODO</p><div class="row">${MODES.map(m=>chip("mode",m[0],m[1],C.mode==m[0])).join("")}</div><p class="lb">REGLAS</p><div class="row">${RULES.map(m=>chip("rule",m[0],m[1],C.rule==m[0])).join("")}</div><div class="note">${RULES.find(r=>r[0]==C.rule)[2]}</div>`;
@@ -1867,9 +2594,12 @@ const nr=s=>s.normalize("NFKC").toLowerCase().normalize("NFD").replace(/[\u0300-
 function romC(v){let c=[""];v.forEach(b=>{const fs=[...new Set([rb(b),ro(b.r||b.t)])];if(fs.length>1&&c.length*fs.length<=64)c=c.flatMap(x=>fs.map(f=>x+f));else c=c.map(x=>x+fs[0])});return[...new Set(c.map(nr))]}
 function matchJ(u,T){const memo=new Map(),rec=(i,p)=>{if(i==T.length)return p==u.length;const k=i*4096+p;if(memo.has(k))return memo.get(k);let r=false;for(const f of T[i])if(f&&u.startsWith(f,p)&&rec(i+1,p+f.length)){r=true;break}memo.set(k,r);return r};return rec(0,0)}
 const PFX=/^(prefectura|región|region|isla|islas|zona|monte|lago|castillo|río|rio|santuario|mar|océano|oceano|presa|dunas|acuario|jardín|jardin|camino|estación|estacion|palacio|torre|cúpula|cupula|gran buda)\s+(de\s+(la\s+|los\s+|las\s+)?)?/i;
+const SYN=new Map();$("syn").textContent.split("\n").filter(l=>l.trim()&&l[0]!="#").forEach(l=>{const i=l.indexOf("|");SYN.set(l.slice(0,i),l.slice(i+1).split(";").map(x=>x.trim()).filter(Boolean))});
+const togN=w=>w.length<3?null:/ces$/.test(w)?w.slice(0,-3)+"z":/z$/.test(w)?w.slice(0,-1)+"ces":/es$/.test(w)&&w.length>4?w.slice(0,-2):/s$/.test(w)?w.slice(0,-1):/[aeiou]$/.test(w)?w+"s":w+"es";
 function mkD(){const lang=C.dal=="both"?rnd(["ja","es"]):C.dal,ans=C.dtask=="copy"?lang:lang=="ja"?"es":"ja";if(!G.q.length)G.q=shuf(G.p.slice());let x=G.q.pop();if(x===G.last&&G.q.length){const y=G.q.pop();G.q.push(x);x=y}G.last=x;
 const w=C.dcont=="w",it={x,w,lang,ans,es:new Set(),esN:new Set(),jv:[],rm:new Set()},addE=t=>{const n=sa(ns(t));if(n){it.es.add(n);it.esN.add(ns0(t).replace(/ /g,""))}};
-if(w){it.say=lang=="ja"?x.h:x.m;[x.m,x.m.replace(PFX,"")].forEach(addE);it.jv.push([[...new Set([x.k,x.h,x.ki?x.e:""].filter(Boolean).map(nk))]]);it.rm.add(nr(ro(x.h)))}
+const addW=t=>{addE(t);const z=ns0(t).split(" "),a=togN(z[z.length-1]);if(a){z[z.length-1]=a;const n=sa(ns(z.join(" ")));if(n){it.es.add(n);it.esN.add(z.join(""))}}};
+if(w){it.say=lang=="ja"?x.h:x.m;[x.m,...(SYN.get(x.m)||[])].forEach(t=>{addW(t);addW(t.replace(PFX,""))});it.jv.push([[...new Set([x.k,x.h,x.ki?x.e:""].filter(Boolean).map(nk))]]);it.rm.add(nr(ro(x.h)))}
 else{it.say=lang=="ja"?x.jp.map(b=>b.r||b.t).join(""):x.es;x.ES.forEach(v=>addE(v.map(b=>b.t).join(" ")));x.J.forEach(v=>{it.jv.push(v.map(b=>[...new Set([nk(b.t),nk(b.r||b.t)])]));romC(v).forEach(r=>it.rm.add(r))})}
 return it}
 function okD(inp,it){const raw=inp.normalize("NFKC").trim();if(!raw)return false;if(it.ans=="es"){const u=sa(ns(raw));return!!u&&(it.es.has(u)||it.esN.has(ns0(raw).replace(/ /g,"")))}
