@@ -94,6 +94,24 @@ mark{background:color-mix(in srgb,var(--ok) 28%,transparent);color:inherit;paddi
 .ptx{text-align:left;background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:10px;padding:10px 12px;margin-top:10px;font-size:.9rem;font-weight:400}.ptx small{color:var(--mut)}
 .gl{text-align:left;max-height:62vh;overflow:auto;margin:10px 0}.gp{margin:10px 0 16px}.gh{font-size:1.7rem;color:var(--red);border-bottom:2px solid var(--line);margin-bottom:6px}.gu{padding:8px 4px;border-bottom:1px solid var(--line);font-size:.92rem}.gu .ptE,.gu .jp{margin:3px 0;font-size:1rem}
 @media(max-width:520px){.tx{display:none}.co{min-width:52px;min-height:44px;font-size:1.2rem}}
+body.ing header{display:none}body.ing #app{padding-top:max(8px,env(safe-area-inset-top,0px))}
+.fc{padding:10px 12px 12px;margin:0 auto 8px}
+.fc .hud{display:flex;align-items:center;gap:10px;margin:0 0 8px;font-size:.95rem;line-height:1}
+.fc .hud .hi{flex:1;text-align:center;color:var(--mut);font-weight:600}
+.fc .x{flex:none;min-width:34px;height:34px;padding:0 10px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);color:var(--mut);font-size:.95rem;line-height:1;transition:.15s}
+.fc .x:hover{border-color:var(--red);color:var(--red)}
+.fc .tb{height:6px;margin-bottom:8px}
+.fc .em.big{width:78px;height:78px;font-size:2.8rem;margin:2px auto 4px}
+.fc .fj{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:2px 10px;margin:2px 0;line-height:1.25}
+.fc .fj .k{font-size:1.7rem;color:var(--red);font-weight:500}.fc .fj .a{font-size:1.85rem;color:var(--ink);font-weight:500}.fc .fj .a.big{font-size:2.5rem;color:var(--red)}
+.fc .fj i{font-style:normal;color:var(--mut);font-size:1.1rem}
+.fc .cnt{margin:2px 0;font-size:.85rem}
+.fc .pr{font-size:1.5rem;margin:6px 0}
+.fc .og{gap:6px;margin:10px 0 6px}
+.fc .o{padding:9px 10px;font-size:1.05rem}.fc .o.i{font-size:2.6rem;padding:6px 0}
+.fc .msg{min-height:2.6em;margin:4px 0;font-size:.9rem;line-height:1.35}.fc .msg .jp{font-size:1.05rem}
+.fc .acts{min-height:44px;margin-top:2px}.fc .acts .act{padding:9px 28px}
+@media(min-width:521px){.fc{padding:16px 20px 16px}.fc .em.big{width:96px;height:96px;font-size:3.4rem}.fc .fj .k{font-size:2.2rem}.fc .fj .a{font-size:2.3rem}.fc .fj .a.big{font-size:3.2rem}.fc .o{padding:11px 12px;font-size:1.15rem}}
 [hidden]{display:none!important}
 </style></head><body>
 <header><div class="sun" id="sun" title="Tema claro / oscuro">遊</div><h1>遊び · MINIJUEGOS</h1><p>Aprende japonés jugando</p><div id="st" class="stats"></div></header>
@@ -3699,29 +3717,29 @@ const chip=(k,v,l,on)=>btn(`f ${on?"on":""}`,`data-a="chip" data-k="${k}" data-v
 const tog=(k,l)=>btn(`f ${C[k]?"on":""}`,`data-a="tg" data-k="${k}"`,l,true);
 function stats(){$("st").innerHTML=`<span class="pill" title="XP" aria-label="XP">⭐ <b>${S.xp}</b></span><span class="pill" title="Tarjetas" aria-label="Tarjetas">🃏 <b>${ALL.length}</b></span><span class="pill" title="Jugadas" aria-label="Jugadas">🎯 <b>${S.seen}</b></span>`}
 /* ── Inicio ── */
-function home(){clr();stats();$("app").innerHTML=`<h2 class="sec">ELIGE UN JUEGO</h2><div class="games">${GAMES.map(g=>`<button class="g" ${g.soon?"disabled":`data-a="game" data-v="${g.id}"`} style="--cc:${g.soon?"var(--mut)":g.id=="memo"?"#2a5d8f":"var(--red)"}" ><span class="gi">${g.ico}</span><b>${g.name}</b><small>${g.desc}</small><i class="tag">${g.tag}</i></button>`).join("")}</div>`}
+function home(){clr();document.body.classList.remove("ing");stats();$("app").innerHTML=`<h2 class="sec">ELIGE UN JUEGO</h2><div class="games">${GAMES.map(g=>`<button class="g" ${g.soon?"disabled":`data-a="game" data-v="${g.id}"`} style="--cc:${g.soon?"var(--mut)":g.id=="memo"?"#2a5d8f":"var(--red)"}" ><span class="gi">${g.ico}</span><b>${g.name}</b><small>${g.desc}</small><i class="tag">${g.tag}</i></button>`).join("")}</div>`}
 /* ── Ajustes ── */
-function setup(g){clr();C.g=g;if(g=="frase")return setupFr();if(g=="dict")return setupDi();if(g=="traz")return setupTz();if(g=="part")return setupPt();const n=pool().length,need=g=="memo"?C.pairs:8;let h=`<div class="panel"><div class="em" style="--cc:var(--red)">${g=="memo"?"🧩":"🎴"}</div><h2>${g=="memo"?"Parejas":"Flashcards"}</h2>`;
+function setup(g){clr();C.g=g;if(!document.body.classList.contains("ing")){document.body.classList.add("ing");scrollTo(0,0)}if(g=="frase")return setupFr();if(g=="dict")return setupDi();if(g=="traz")return setupTz();if(g=="part")return setupPt();const n=pool().length,need=g=="memo"?C.pairs:8;let h=`<div class="panel"><div class="em" style="--cc:var(--red)">${g=="memo"?"🧩":"🎴"}</div><h2>${g=="memo"?"Parejas":"Flashcards"}</h2>`;
 if(g=="flash")h+=`<p class="lb">MODO</p><div class="row">${MODES.map(m=>chip("mode",m[0],m[1],C.mode==m[0])).join("")}</div><p class="lb">REGLAS</p><div class="row">${RULES.map(m=>chip("rule",m[0],m[1],C.rule==m[0])).join("")}</div><div class="note">${RULES.find(r=>r[0]==C.rule)[2]}</div>`;
 else h+=`<p class="lb">PAREJAS</p><div class="row">${[6,8,10].map(v=>chip("pairs",v,v,C.pairs==v)).join("")}</div><p class="lb">UNIR</p><div class="row">${[["ie","🖼️ ↔ 🇪🇸"],["ij","🖼️ ↔ 🇯🇵"],["mj","🇪🇸 ↔ 🇯🇵"]].map(v=>chip("ptype",v[0],v[1],C.ptype==v[0])).join("")}</div>`;
 h+=`<p class="lb">ESCRITURA</p><div class="row">${ESCS.map(m=>chip("esc",m[0],m[1],C.esc==m[0])).join("")}</div><p class="lb">CATEGORÍAS</p><div class="row cats"><button class="f ${C.cats.length==Object.keys(CT).length?"on":""}" data-a="allc">Todas</button><button class="f sm" data-a="tcs" title="Elegir categorías" aria-label="Elegir categorías">${C.csel?"▴":"▾"}</button></div>${C.csel?`<div class="row cats">${Object.keys(CT).map(k=>`<button class="f ic ${C.cats.includes(k)?"on":""}" style="--cc:${CT[k][1]}" data-a="cat" data-v="${k}" title="${CT[k][0]}" aria-label="${CT[k][0]}">${CT[k][2]}</button>`).join("")}</div>`:""}<p class="lb">EXTRAS</p><div class="row">${g=="flash"?tog("timer","⏱️ Contrarreloj (10 s)")+tog("hint","🖼️ Icono en lectura")+tog("voice","🔊 Voz automática"):""}${tog("ro","Aa Romaji")}</div>
 <div class="note">🃏 ${n} tarjetas disponibles${n<need?" · elige más categorías o escrituras":""}</div><div class="acts"><button class="act co" data-a="start" ${n<need?"disabled":""} title="¡Jugar!" aria-label="¡Jugar!">▶️<span class="tx"> ¡Jugar!</span></button><button class="f co" data-a="home" title="Inicio" aria-label="Inicio">🏠<span class="tx"> Inicio</span></button></div></div>`;$("app").innerHTML=h}
 /* ── Flashcards ── */
-function mk(c,mode){const d=D(c),r=C.ro?`<div class="cnt">${ro(c.h)}</div>`:"",col=CT[c.c][1],ico=`<div class="em big" style="--cc:${col}">${eh(c,"big")}</div>`,jp=`<div class="jbig jp">${d}</div>${r}`;
+function mk(c,mode){const d=D(c),r=C.ro?`<div class="cnt">${ro(c.h)}</div>`:"",col=CT[c.c][1],ico=`<div class="em big" style="--cc:${col}">${eh(c,"big")}</div>`,jp=(d!=c.h?`<div class="fj"><span class="k jp">${d}</span><i>•</i><span class="a jp">${c.h}</span></div>`:`<div class="fj"><span class="a big jp">${d}</span></div>`)+r;
 const T=(l,f)=>l.map(x=>({v:x.id,h:f(x)})),I=l=>l.map(x=>({v:x.id,h:eh(x,"tile"),i:1})),sh=a=>shuf(a);
 const fw=x=>form(x,c)&&!!x.ki==!!c.ki,fi=x=>!!x.ki==!!c.ki;
 switch(mode){
-case"ico2es":return{p:ico+`<div class="cnt">¿Qué es esto?</div>`,o:sh(T([c,...dis(c,x=>x.m)],x=>x.m))};
+case"ico2es":return{p:ico,o:sh(T([c,...dis(c,x=>x.m)],x=>x.m))};
 case"ico2jp":return{p:ico+`<div class="cnt">${c.ki?"¿Cómo se lee?":"¿Cómo se escribe en japonés?"}</div>`,o:sh(T([c,...dis(c,x=>D(x),fw)],x=>`<span class="jp">${D(x)}</span>${C.ro?`<small>${ro(x.h)}</small>`:""}`))};
 case"es2ico":return{p:`<div class="pr">${c.m}</div><div class="cnt">${c.ki?"¿Cuál es su kanji?":"¿Cuál es el icono?"}</div>`,o:sh(I([c,...dis(c,x=>x.e,fi)]))};
 case"jp2ico":return{p:jp+`<div class="cnt">${c.ki?"¿Qué kanji es?":"¿Qué icono es?"}</div>`,o:sh(I([c,...dis(c,x=>x.e,fi)]))};
-case"jp2es":return{p:(C.hint?ico:"")+(d!=c.h?`<div class="jbig jp">${d}</div><div class="cnt jp">${c.h}</div>${r}`:jp)+`<div class="cnt">¿Qué significa?</div>`,o:sh(T([c,...dis(c,x=>x.m)],x=>x.m))};
+case"jp2es":return{p:(C.hint?ico:"")+jp,o:sh(T([c,...dis(c,x=>x.m)],x=>x.m))};
 default:return{p:SPEECH?`<button class="sp big" data-a="say" data-v="${c.h}">🔊</button><div class="cnt">¿Qué has oído?</div>`:jp+`<div class="cnt">(sin voz en este navegador) ¿Qué icono es?</div>`,o:sh(I([c,...dis(c,x=>x.e,fi)])),ear:1}}}
 function pull(p){const free=C.rule=="libre";if(!G.q.length){G.q=shuf(free?[...new Map(p.map(c=>[c.id,c])).values()]:[...p,...p.filter(c=>S.miss[c.id])]);G.size=G.q.length;G.round++}let c=G.q.pop();if(c.id==G.last&&G.q.length){const d=G.q.pop();G.q.push(c);c=d}G.last=c.id;return c}
 function startFlash(){const p=pool();G={p,q:[],round:0,size:0,n:0,total:Math.min(15,p.length),lives:3,score:0,st:0,ms:0,ok:0,miss:[],left:60,busy:true};nextQ();tm=setInterval(tick,100)}
 function nextQ(){if(!G)return;const c=pull(G.p),m=c.sh?"jp2es":C.mode=="mix"?rnd(MIX):C.mode,q=mk(c,m);G.c=c;G.qa=0;G.mode=m;G.t0=Date.now();G.busy=false;G.tl=C.timer&&C.rule!="sprint"?10000:0;
 const info=C.rule=="clasico"?`${G.n+1} / ${G.total}`:C.rule=="super"?hearts(G.lives):C.rule=="libre"?`♾️ ${G.size-G.q.length} / ${G.size}${G.round>1?` · ronda ${G.round}`:""}`:`⏳ <span id="sl">${Math.ceil(G.left)}</span> s`;
-$("app").innerHTML=`<div class="panel"><div class="hud"><span>${info}</span><span>🔥 ${G.st}</span><span>⭐ ${G.score}</span></div><div class="tb"><i id="bar"></i></div>${q.p}<div class="og ${q.o[0].i?"ic":""}">${q.o.map(o=>`<button class="o ${o.i?"i":"jp"}" data-a="ans" data-v="${o.v}">${o.h}</button>`).join("")}</div><div class="msg" id="msg"></div><div class="acts"><button class="act" id="nx" data-a="nx" hidden>Siguiente ➜</button><button class="f" data-a="${C.rule=="libre"?"quit":"home"}">✕ Salir</button></div></div>`;
+$("app").innerHTML=`<div class="panel fc"><div class="hud"><button class="x" data-a="${C.rule=="libre"?"quit":"home"}" title="Salir" aria-label="Salir">✕</button><span class="hi">${info}</span><span>🔥 ${G.st}</span><span>⭐ ${G.score}</span></div><div class="tb"><i id="bar"></i></div>${q.p}<div class="og ${q.o[0].i?"ic":""}">${q.o.map(o=>`<button class="o ${o.i?"i":"jp"}" data-a="ans" data-v="${o.v}">${o.h}</button>`).join("")}</div><div class="msg" id="msg"></div><div class="acts"><button class="act" id="nx" data-a="nx" hidden>Siguiente ➜</button></div></div>`;
 if(q.ear||C.voice&&m!="es2ico"&&m!="ico2es"&&m!="ico2jp")say(c.h)}
 function tick(){if(!G||!G.c)return;if(G.fr)return ftick();if(G.tz)return tzTick();if(G.pt)return ptTick();const b=$("bar");if(C.rule=="sprint"){G.left-=.1;const s=$("sl");if(s)s.textContent=Math.max(0,Math.ceil(G.left));if(b){b.style.width=Math.max(0,G.left/60*100)+"%";b.className=G.left<10?"lo":""}if(G.left<=0)return end()}else if(G.tl&&!G.busy){const e=Date.now()-G.t0;if(b){b.style.width=Math.max(0,100-e/G.tl*100)+"%";b.className=e>G.tl*.7?"lo":""}if(e>=G.tl)ans(null)}}
 function ans(v){if(!G||G.busy)return;G.busy=true;const c=G.c,ok=v==c.id,el=Date.now()-G.t0;
@@ -4152,7 +4170,7 @@ else if(a=="hint")hintFr();
 else if(a=="fnx"){if(G.over)endFr();else nextS()}
 else if(a=="set")setup(C.g);
 else if(a=="home"){home()}
-else if(a=="quit"){if(G&&G.n){if(G.qa)return end();G.qa=1;const q=document.querySelector("[data-a=quit]");if(q)q.textContent="✕ ¿Seguro?";setTimeout(()=>{if(G){G.qa=0;const q=document.querySelector("[data-a=quit]");if(q)q.textContent="✕ Salir"}},3000)}else home()}
+else if(a=="quit"){if(G&&G.n){if(G.qa)return end();G.qa=1;const q=document.querySelector("[data-a=quit]");if(q)q.textContent="✕ ¿Seguro?";setTimeout(()=>{if(G){G.qa=0;const q=document.querySelector("[data-a=quit]");if(q)q.textContent="✕"}},3000)}else home()}
 else if(a=="ans")ans(v);
 else if(a=="nx")nextQ();
 else if(a=="say")say(v);
